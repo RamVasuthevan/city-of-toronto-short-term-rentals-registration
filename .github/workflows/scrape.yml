@@ -34,8 +34,8 @@ jobs:
 
       - name: Commit and Push if Files Changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Automated"
+          git config user.email "actions@users.noreply.github.com"
           git add short-term-rental-registrations-data.csv
           if git diff --cached --quiet; then
             echo "No changes to commit"
