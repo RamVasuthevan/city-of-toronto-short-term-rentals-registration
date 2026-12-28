@@ -1,6 +1,7 @@
 operator_registration_number,address,unit,postal_code,property_type,ward_number,ward_name
 STR-2201-HPYDVK,586 Spadina Ave,1,M5S,Apartment,11,University-Rosedale
 STR-2207-FFFPHB,1384 Queen St W,1,M6K,Apartment,4,Parkdale-High Park
+STR-2308-GKQXVT,9 London St,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2303-HKTBHX,52 Arnold Ave,,M5A,Townhouse/ Row House,13,Toronto Centre
 STR-2305-JGJPHZ,884 College St,Second Floor,M6H,Duplex/Triplex/Fourplex,9,Davenport
 STR-2204-GDFHHF,55 Bremner Blvd,4008,M5J,Condominium,10,Spadina-Fort York
@@ -623,11 +624,11 @@ STR-2302-GJQKVS,78 Augusta Ave,,M5T,Townhouse/ Row House,10,Spadina-Fort York
 STR-2302-HXWKVY,54 Brunswick Ave,,M5S,Single/Semi-detached House,11,University-Rosedale
 STR-2302-GKFXVS,98 Lillian St,2412,M4S,Condominium,12,Toronto-St. Paul's
 STR-2302-HJRRVX,3 Channel Ave,,M5J,Single/Semi-detached House,10,Spadina-Fort York
-STR-2302-HGDRVW,20 Prust Ave,,M4L,Single/Semi-detached House,14,Toronto-Danforth
 STR-2302-GVKRVV,2 Eva Rd,1328,M9C,Condominium,2,Etobicoke Centre
 STR-2302-GWRRVV,8 Petman Ave,,M4S,Single/Semi-detached House,15,Don Valley West
 STR-2302-HMDRVX,14 York St,5605,M5J,Condominium,10,Spadina-Fort York
 STR-2302-GHKRVS,209 Fort York Blvd,1262,M5V,Condominium,10,Spadina-Fort York
+STR-2302-HGDRVW,20 Prust Ave,,M4L,Single/Semi-detached House,14,Toronto-Danforth
 STR-2302-HXHDVY,18 Sawley Dr,,M2K,Single/Semi-detached House,17,Don Valley North
 STR-2302-FKXRVP,65 Bremner Blvd,1503,M5J,Condominium,10,Spadina-Fort York
 STR-2302-JGDRVZ,231 Fort York Blvd,111,M5V,Condominium,10,Spadina-Fort York
@@ -1818,7 +1819,6 @@ STR-2307-FMBPHQ,87 Rivercrest Rd,,M6S,Single/Semi-detached House,4,Parkdale-High
 STR-2307-GKVPHT,151 Dan Leckie Way,911,M5V,Condominium,10,Spadina-Fort York
 STR-2307-HRVPHY,65 Bremner Blvd,2809,M5J,Condominium,10,Spadina-Fort York
 STR-2307-GDFBHS,65 Bremner Blvd,3406,M5J,Condominium,10,Spadina-Fort York
-STR-2307-GLLBHT,1612 O'Connor Dr,,M4B,Townhouse/ Row House,19,Beaches-East York
 STR-2307-FXFBHR,680 Brown's Line,,M8W,Single/Semi-detached House,3,Etobicoke-Lakeshore
 STR-2307-GFLBHS,21 Iceboat Ter,531,M5V,Condominium,10,Spadina-Fort York
 STR-2307-HVHPHY,32 Simpson Ave,,M4K,Single/Semi-detached House,14,Toronto-Danforth
@@ -1901,7 +1901,6 @@ STR-2308-GRPRVT,197 Osler St,,M6N,Single/Semi-detached House,9,Davenport
 STR-2308-GYVRVV,300 Front St W,4504,M5V,Condominium,10,Spadina-Fort York
 STR-2308-HHSDVW,439 St Clarens Ave,BSMT,M6H,Duplex/Triplex/Fourplex,9,Davenport
 STR-2308-FLWXVQ,428 Kenneth Ave,1,M2N,Townhouse/ Row House,18,Willowdale
-STR-2308-GKQXVT,9 London St,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2308-HBCXVW,181 Booth Ave,,M4M,Single/Semi-detached House,14,Toronto-Danforth
 STR-2308-GTMKVV,22 Rayside Dr,,M9C,Single/Semi-detached House,2,Etobicoke Centre
 STR-2308-FHCXVP,125 Barker Ave,,M4C,Single/Semi-detached House,19,Beaches-East York
@@ -1995,10 +1994,10 @@ STR-2310-HWTKVY,28 Linden St,307,M4Y,Condominium,13,Toronto Centre
 STR-2310-GRZKVT,300 Front St W,312,M5V,Condominium,10,Spadina-Fort York
 STR-2310-HRJXVX,300 Front St W,3009,M5V,Condominium,10,Spadina-Fort York
 STR-2310-FMYDVQ,18 Riverdale Ave,,M4K,Single/Semi-detached House,14,Toronto-Danforth
-STR-2310-JCFDVZ,92 Whitburn Cres,Main Floor,M3M,Single/Semi-detached House,6,York Centre
 STR-2310-FGYDVP,21 Iceboat Ter,3701,M5V,Apartment,10,Spadina-Fort York
 STR-2310-FQFDVQ,56 Kilchurn Castle Dr,,M1T,Single/Semi-detached House,22,Scarborough-Agincourt
 STR-2310-GFSDVS,3931 Bloor St W,,M9B,Single/Semi-detached House,3,Etobicoke-Lakeshore
+STR-2310-JCFDVZ,92 Whitburn Cres,Main Floor,M3M,Single/Semi-detached House,6,York Centre
 STR-2310-FYBRVR,47 Vradenberg Dr,,M1T,Single/Semi-detached House,22,Scarborough-Agincourt
 STR-2310-HFBRVW,45 Minnacote Ave,,M1E,Single/Semi-detached House,25,Scarborough-Rouge Park
 STR-2310-FSSDVQ,65 Ellerbeck St,,M4K,Single/Semi-detached House,14,Toronto-Danforth
@@ -2022,6 +2021,7 @@ STR-2310-GZJXVV,251 Jarvis St,3015,M5B,Condominium,13,Toronto Centre
 STR-2310-HYCXVY,300 Front St W,314,M5V,Condominium,10,Spadina-Fort York
 STR-2310-FLVVHQ,955 Bay St,3807,M5S,Condominium,13,Toronto Centre
 STR-2310-FVBVHR,144 Morse St,,M4M,Single/Semi-detached House,14,Toronto-Danforth
+STR-2310-FKSHHP,31 Hedgewood rd,,M2L,Single/Semi-detached House,15,Don Valley West
 STR-2310-FVSHHR,2246 Queen St E,B,M4E,Duplex/Triplex/Fourplex,19,Beaches-East York
 STR-2310-GCYHHS,848 Dovercourt Rd,,M6H,Single/Semi-detached House,9,Davenport
 STR-2310-HZLHHZ,12 York St,3408,M5J,Condominium,10,Spadina-Fort York
@@ -2036,6 +2036,7 @@ STR-2310-FHSHHP,102 Ulster St,,M5S,Single/Semi-detached House,11,University-Rose
 STR-2310-GHBVHS,915 King St W,201,M6K,Apartment,10,Spadina-Fort York
 STR-2310-GHSHHS,17 Coneflower Cres,204,M2R,Townhouse/ Row House,6,York Centre
 STR-2310-JFFHHZ,1209 Glencairn Ave,,M6B,Single/Semi-detached House,8,Eglinton-Lawrence
+STR-2311-GYZPHV,24 Mooreshead Dr,,M9C,Single/Semi-detached House,2,Etobicoke Centre
 STR-2310-HQYHHX,18 Yonge St,1615,M5E,Condominium,10,Spadina-Fort York
 STR-2310-FMMPHQ,300 Front St W,2902,M5V,Condominium,10,Spadina-Fort York
 STR-2310-GLGPHT,188 Lippincott St,A,M5S,Condominium,11,University-Rosedale
@@ -2068,19 +2069,17 @@ STR-2310-GGPVHS,955 Bay St,617,M5S,Condominium,13,Toronto Centre
 STR-2310-HMPVHX,29 Lyndale Dr,,M2N,Single/Semi-detached House,18,Willowdale
 STR-2310-FRSHHQ,62 Frost St,,M9W,Single/Semi-detached House,1,Etobicoke North
 STR-2310-HGPVHW,115 Palm Dr,Basement,M3H,Single/Semi-detached House,6,York Centre
-STR-2310-FKSHHP,31 Hedgewood rd,,M2L,Single/Semi-detached House,15,Don Valley West
 STR-2310-GJLHHS,143 Kingston Rd,,M4L,Single/Semi-detached House,19,Beaches-East York
 STR-2310-FTPVHQ,250 Delaware Ave,R,M6H,Single/Semi-detached House,9,Davenport
 STR-2310-GKTPHT,1A Normandy Blvd,,M4L,Single/Semi-detached House,19,Beaches-East York
 STR-2310-HBXBHW,890 Mount Pleasant Rd,207,M4P,Apartment,12,Toronto-St. Paul's
-STR-2311-GRTPHT,92 Bowie Ave,,M6E,Single/Semi-detached House,8,Eglinton-Lawrence
 STR-2310-FFZPHP,155 Yorkville Ave,3112,M5R,Condominium,11,University-Rosedale
 STR-2311-GVXBHV,5229 Dundas St W,711,M9B,Condominium,3,Etobicoke-Lakeshore
 STR-2311-HTRBHY,145 Medland St,,M6P,Single/Semi-detached House,4,Parkdale-High Park
 STR-2311-GXDBHV,119 Barker Ave,,M4C,Single/Semi-detached House,19,Beaches-East York
 STR-2311-FYZPHR,88 Tecumseth St,Main Floor,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2311-HFZPHW,10 Nassau St,,M5T,Single/Semi-detached House,11,University-Rosedale
-STR-2311-GYZPHV,24 Mooreshead Dr,,M9C,Single/Semi-detached House,2,Etobicoke Centre
+STR-2311-GRTPHT,92 Bowie Ave,,M6E,Single/Semi-detached House,8,Eglinton-Lawrence
 STR-2311-HQMPHX,145A Bexhill Ave,,M1L,Single/Semi-detached House,20,Scarborough Southwest
 STR-2311-GKVVHT,955 Bay St,320,M5S,Condominium,13,Toronto Centre
 STR-2311-HRVVHY,66 Edgewood Ave,Unit 5,M4L,Apartment,19,Beaches-East York
@@ -2178,7 +2177,7 @@ STR-2312-GTMRVV,438 Vaughan Rd,,M6C,Single/Semi-detached House,12,Toronto-St. Pa
 STR-2312-HCKDVW,346E Jarvis St,,M4Y,Townhouse/ Row House,13,Toronto Centre
 STR-2312-FGMRVP,12 York St,3508,M5J,Condominium,10,Spadina-Fort York
 STR-2312-FXRDVR,12 York St,2905,M5J,Condominium,10,Spadina-Fort York
-STR-2401-GDTRVS,24 Sheridan Ave,1,M6K,Duplex/Triplex/Fourplex,9,Davenport
+STR-2401-HRTRVY,123 Woodbine Ave,112,M4L,Condominium,19,Beaches-East York
 STR-2312-FQZRVQ,84 Darby Crt,,M1B,Single/Semi-detached House,25,Scarborough-Rouge Park
 STR-2312-FZMRVR,38 Abell St,218,M6J,Condominium,9,Davenport
 STR-2312-GJKDVS,10 Capreol Crt,509,M5V,Condominium,10,Spadina-Fort York
@@ -2199,13 +2198,13 @@ STR-2401-GSHXVT,123 Hillsdale Ave E,,M4S,Single/Semi-detached House,12,Toronto-S
 STR-2401-HYHXVY,15 Hertle Ave,,M4L,Single/Semi-detached House,14,Toronto-Danforth
 STR-2401-FDTRVP,21 Iceboat Ter,1115,M5V,Condominium,10,Spadina-Fort York
 STR-2401-FLZRVQ,145 Caledonia Rd,,M6E,Single/Semi-detached House,9,Davenport
-STR-2401-FYZRVR,44 D'Arcy St,B,M5T,Single/Semi-detached House,11,University-Rosedale
-STR-2401-HRTRVY,123 Woodbine Ave,112,M4L,Condominium,19,Beaches-East York
 STR-2401-FFKDVP,26 Fennings St,,M6J,Townhouse/ Row House,10,Spadina-Fort York
+STR-2401-GDTRVS,24 Sheridan Ave,1,M6K,Duplex/Triplex/Fourplex,9,Davenport
 STR-2401-GMRDVT,2300 St Clair Ave W,509,M6N,Apartment,5,York South-Weston
 STR-2401-GVXDVV,14 York St,307,M5J,Condominium,10,Spadina-Fort York
 STR-2401-JBXDVZ,2 Anndale Dr,607,M2N,Condominium,18,Willowdale
 STR-2401-GXDDVV,14 York St,5610,M5J,Condominium,10,Spadina-Fort York
+STR-2401-FYZRVR,44 D'Arcy St,B,M5T,Single/Semi-detached House,11,University-Rosedale
 STR-2401-GYKDVV,9 Wilkins Ave,,M5A,Townhouse/ Row House,13,Toronto Centre
 STR-2401-HGRDVW,43 Bernice Cres,,M6N,Single/Semi-detached House,5,York South-Weston
 STR-2401-HXDDVY,783 Adelaide St W,,M6J,Single/Semi-detached House,10,Spadina-Fort York
@@ -2233,10 +2232,10 @@ STR-2401-HTDDVY,213 Mutual St,,M5B,Townhouse/ Row House,13,Toronto Centre
 STR-2401-HMDDVX,8 Wellesley St E,707,M4Y,Condominium,13,Toronto Centre
 STR-2401-HVKDVY,231 Fort York Blvd,2205,M5V,Condominium,10,Spadina-Fort York
 STR-2401-GPZRVT,300 Front St W,2203,M5V,Condominium,10,Spadina-Fort York
-STR-2401-FPLKVQ,87 Robinson St,,M6J,Single/Semi-detached House,10,Spadina-Fort York
 STR-2401-HYMRVY,65 Bertha Ave,B,M1L,Single/Semi-detached House,20,Scarborough Southwest
 STR-2401-FFPXVP,181 E De Grassi St N,,M4M,Single/Semi-detached House,14,Toronto-Danforth
 STR-2401-FGFKVP,386 Rosewell Ave,A,M4R,Single/Semi-detached House,8,Eglinton-Lawrence
+STR-2401-FPLKVQ,87 Robinson St,,M6J,Single/Semi-detached House,10,Spadina-Fort York
 STR-2401-FWSKVR,40 Scollard St,902,M5R,Apartment,11,University-Rosedale
 STR-2401-HCSKVW,14 York St,2305,M5J,Condominium,10,Spadina-Fort York
 STR-2401-HTVXVY,14 York St,1901,M5J,Condominium,10,Spadina-Fort York
@@ -2251,6 +2250,7 @@ STR-2401-FRYKVQ,14 Crofton Rd,,M4G,Single/Semi-detached House,15,Don Valley West
 STR-2401-FSPXVQ,171 Symons St,,M8V,Single/Semi-detached House,3,Etobicoke-Lakeshore
 STR-2401-JFPXVZ,136 Gilmour Ave,,M6P,Single/Semi-detached House,4,Parkdale-High Park
 STR-2401-FKYKVP,56 Brookmount Rd,,M4L,Single/Semi-detached House,19,Beaches-East York
+STR-2404-GLRHHT,115A Harrison St,BSMT,M6J,Townhouse/ Row House,9,Davenport
 STR-2401-JGFKVZ,2405 Queen St E,101,M4E,Apartment,19,Beaches-East York
 STR-2401-GZVXVV,955 Bay St,2306,M5S,Condominium,13,Toronto Centre
 STR-2401-HRHXVX,98 Seaton St,,M5A,Single/Semi-detached House,13,Toronto Centre
@@ -2327,7 +2327,6 @@ STR-2402-GXQBHV,390 Berkeley St,,M5A,Single/Semi-detached House,13,Toronto Centr
 STR-2402-JDQBHZ,62 The Queensway,,M6S,Single/Semi-detached House,4,Parkdale-High Park
 STR-2402-FJYPHP,5 Leonard Ave,B,M5T,Duplex/Triplex/Fourplex,11,University-Rosedale
 STR-2402-FSFPHQ,121 Kingston Rd,,M4L,Single/Semi-detached House,19,Beaches-East York
-STR-2408-HRQLBY,54 Shirley St,,M6K,Townhouse/ Row House,9,Davenport
 STR-2402-GHSPHS,965 Dufferin St,,M6H,Single/Semi-detached House,9,Davenport
 STR-2402-HGLPHW,300 Front St W,1708,M5V,Condominium,10,Spadina-Fort York
 STR-2402-GJJBHS,20 High Park Gdns,,M6R,Single/Semi-detached House,4,Parkdale-High Park
@@ -2445,7 +2444,6 @@ STR-2404-JGWBHZ,14 York St,4806,M5J,Condominium,10,Spadina-Fort York
 STR-2404-FDZVHP,126 Euclid Ave,,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2404-HBMVHW,256 Parliament St,,M5A,Single/Semi-detached House,13,Toronto Centre
 STR-2404-HRZVHY,155 Yorkville Ave,1614,M5R,Condominium,11,University-Rosedale
-STR-2404-GLRHHT,115A Harrison St,BSMT,M6J,Townhouse/ Row House,9,Davenport
 STR-2404-GMGVHT,293 Harbord St,Main Floor,M6G,Duplex/Triplex/Fourplex,11,University-Rosedale
 STR-2404-FHMVHP,12 York St,4708,M5J,Condominium,10,Spadina-Fort York
 STR-2404-FXZVHR,41 Stanhope Ave,,M4K,Single/Semi-detached House,14,Toronto-Danforth
@@ -2462,7 +2460,6 @@ STR-2404-HXZVHY,158 Galley Ave,,M6R,Single/Semi-detached House,4,Parkdale-High P
 STR-2404-GSRHHT,20 John St,319,M5V,Condominium,10,Spadina-Fort York
 STR-2404-HJDHHW,14 York St,406,M5J,Condominium,10,Spadina-Fort York
 STR-2404-GLCBHT,101 Peter St,2112,M5V,Condominium,10,Spadina-Fort York
-STR-2409-GPCPPT,35 Wright Ave,,M6R,Townhouse/ Row House,4,Parkdale-High Park
 STR-2404-HSCBHY,55 Bremner Blvd,4909,M5J,Condominium,10,Spadina-Fort York
 STR-2404-FMYPHQ,10 Mimico Ave,,M8V,Single/Semi-detached House,3,Etobicoke-Lakeshore
 STR-2404-FXLPHR,155 Yorkville Ave,2203,M5R,Condominium,11,University-Rosedale
@@ -2510,6 +2507,7 @@ STR-2404-FMLRVQ,101 Peter St,3303,M5V,Condominium,10,Spadina-Fort York
 STR-2404-FVSRVR,177 Gamble Ave,,M4J,Single/Semi-detached House,14,Toronto-Danforth
 STR-2405-GSQDVT,188 Cumberland St,1409,M5R,Condominium,11,University-Rosedale
 STR-2404-GLWDVT,185 Colbeck St,,M6S,Single/Semi-detached House,4,Parkdale-High Park
+STR-2404-HQJDVX,130 Springhurst Ave,Main,M6K,Duplex/Triplex/Fourplex,4,Parkdale-High Park
 STR-2404-GFFRVS,125 McMahon Dr,TH01,M2K,Townhouse/ Row House,17,Don Valley North
 STR-2404-GVSRVV,300 Front St W,1914,M5V,Condominium,10,Spadina-Fort York
 STR-2404-FHCDVP,17 Evergreen Ave,,M8W,Single/Semi-detached House,3,Etobicoke-Lakeshore
@@ -2518,7 +2516,6 @@ STR-2404-FZLRVR,29 Elmview Dr,,M1N,Single/Semi-detached House,20,Scarborough Sou
 STR-2404-GQYRVT,14 York St,5907,M5J,Condominium,10,Spadina-Fort York
 STR-2404-GRQDVT,48 Nassau St,B,M5T,Single/Semi-detached House,11,University-Rosedale
 STR-2404-GYWDVV,52 Garnet Ave,,M6G,Single/Semi-detached House,11,University-Rosedale
-STR-2404-HQJDVX,130 Springhurst Ave,Main,M6K,Duplex/Triplex/Fourplex,4,Parkdale-High Park
 STR-2404-GZLRVV,145 Whitburn Cres,Main,M3M,Single/Semi-detached House,6,York Centre
 STR-2404-HHSRVW,445 Concord Ave,Ground,M6H,Single/Semi-detached House,9,Davenport
 STR-2404-HQYRVX,65 Bremner Blvd,4703,M5J,Condominium,10,Spadina-Fort York
@@ -2559,14 +2556,13 @@ STR-2405-GRXKVT,10 Dacotah Ave,,M5J,Single/Semi-detached House,10,Spadina-Fort Y
 STR-2405-JGDKVZ,2 1/2 Palmerston Ave,,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2405-GBZXVR,72 Oakwood Ave,3,M6H,Single/Semi-detached House,9,Davenport
 STR-2405-GZTXVV,300 Front St W,605,M5V,Condominium,10,Spadina-Fort York
-STR-2405-HZXKVZ,59 Harvard Ave,,M6R,Single/Semi-detached House,4,Parkdale-High Park
 STR-2405-HYMXVY,30 Clinton St,,M6J,Single/Semi-detached House,11,University-Rosedale
 STR-2405-JGTXVZ,21 Iceboat Ter,1707,M5V,Condominium,10,Spadina-Fort York
+STR-2406-HDSVPW,19 Bank St,Main,M6K,Single/Semi-detached House,9,Davenport
 STR-2405-GCSRVS,300 Front St W,3707,M5V,Condominium,10,Spadina-Fort York
 STR-2405-HRYRVY,88 Carr St,33,M5T,Townhouse/ Row House,10,Spadina-Fort York
 STR-2405-HKJDVX,60 Cobden St,,M2R,Single/Semi-detached House,18,Willowdale
 STR-2405-GFQDVS,77 Bartley Dr,,M4A,Single/Semi-detached House,16,Don Valley East
-STR-2405-GZWDVV,20 Gatewood Cres,,M9A,Single/Semi-detached House,2,Etobicoke Centre
 STR-2405-HTWDVY,300 Front St W,3607,M5V,Condominium,10,Spadina-Fort York
 STR-2405-GWSRVV,83 Chelsea Ave,,M6P,Single/Semi-detached House,4,Parkdale-High Park
 STR-2405-JCSRVZ,206 St George St,808,M5R,Apartment,11,University-Rosedale
@@ -2575,16 +2571,17 @@ STR-2405-JDYRVZ,215 Fort York Blvd,513,M5V,Condominium,10,Spadina-Fort York
 STR-2405-GJSRVS,46 Sunfield Rd,,M3M,Single/Semi-detached House,6,York Centre
 STR-2405-HXYRVY,644 Rhodes Ave,,M4J,Single/Semi-detached House,14,Toronto-Danforth
 STR-2405-FLQDVP,188 Cumberland St,812,M5R,Condominium,11,University-Rosedale
+STR-2405-GZWDVV,20 Gatewood Cres,,M9A,Single/Semi-detached House,2,Etobicoke Centre
 STR-2405-HRJDVX,39 Sentinel Rd,,M3J,Single/Semi-detached House,6,York Centre
 STR-2405-FVMXVR,768 Cummer Ave,,M2H,Single/Semi-detached House,17,Don Valley North
 STR-2405-FWDKVR,25 Purdy Cres,,M9N,Single/Semi-detached House,5,York South-Weston
 STR-2405-HKKKVX,675 Euclid Ave,Basement Apt.,M6G,Duplex/Triplex/Fourplex,11,University-Rosedale
+STR-2405-HZXKVZ,59 Harvard Ave,,M6R,Single/Semi-detached House,4,Parkdale-High Park
 STR-2405-GMGXVT,65 Bremner Blvd,1401,M5J,Condominium,10,Spadina-Fort York
 STR-2405-FGXKVP,955 Bay St,811,M5S,Condominium,13,Toronto Centre
 STR-2405-GMXKVT,101 Combe Ave,1,M3H,Single/Semi-detached House,6,York Centre
 STR-2405-FXZXVR,193 Osler St,,M6N,Single/Semi-detached House,9,Davenport
 STR-2405-FRKKVQ,209 Fort York Blvd,179,M5V,Condominium,10,Spadina-Fort York
-STR-2405-HYRKVY,590 Indian Grove,,M6P,Townhouse/ Row House,4,Parkdale-High Park
 STR-2405-FJTXVP,2 Evelyn Ave,,M6P,Single/Semi-detached House,4,Parkdale-High Park
 STR-2405-FZGXVR,270 Wellington St W,513,M5V,Condominium,10,Spadina-Fort York
 STR-2405-GXZXVV,21 Iceboat Ter,2210,M5V,Condominium,10,Spadina-Fort York
@@ -2598,6 +2595,7 @@ STR-2405-GJTXVS,47 Taunton Rd,BSMT,M4S,Single/Semi-detached House,15,Don Valley 
 STR-2405-HHMXVW,1 Shaw St,802,M6K,Condominium,10,Spadina-Fort York
 STR-2405-HQTXVX,14 York St,3201,M5J,Condominium,10,Spadina-Fort York
 STR-2405-HXZXVY,14 York St,1908,M5J,Condominium,10,Spadina-Fort York
+STR-2405-HYRKVY,590 Indian Grove,,M6P,Townhouse/ Row House,4,Parkdale-High Park
 STR-2405-FMJDVQ,81 O'Connor Dr,,M4K,Single/Semi-detached House,14,Toronto-Danforth
 STR-2405-GCWDVS,33 Salem Ave,laneway suite,M6H,Single/Semi-detached House,9,Davenport
 STR-2405-HJWDVX,215 Fort York Blvd,1608,M5V,Condominium,10,Spadina-Fort York
@@ -2712,7 +2710,6 @@ STR-2406-GMQHPT,80 John St,2201,M5V,Condominium,10,Spadina-Fort York
 STR-2406-HLJHPX,55 Bremner Blvd,1505,M5J,Condominium,10,Spadina-Fort York
 STR-2406-HTQHPY,151 Dan Leckie Way,742,M5V,Condominium,10,Spadina-Fort York
 STR-2406-FQLVPQ,251 Jarvis St,2715,M5B,Condominium,13,Toronto Centre
-STR-2406-HDSVPW,19 Bank St,Main,M6K,Single/Semi-detached House,9,Davenport
 STR-2406-HVFVPY,101 Peter St,3309,M5V,Condominium,10,Spadina-Fort York
 STR-2406-FHWHPP,300 Front St W,4606,M5V,Condominium,10,Spadina-Fort York
 STR-2406-GXCHPV,300 Front St W,2702,M5V,Condominium,10,Spadina-Fort York
@@ -2722,7 +2719,6 @@ STR-2406-GQLVPT,155 Yorkville Ave,420,M5R,Condominium,11,University-Rosedale
 STR-2406-HPFVPX,769A Pape Ave,,M4K,Single/Semi-detached House,14,Toronto-Danforth
 STR-2406-HWLVPY,129 Marion St,2,M6R,Duplex/Triplex/Fourplex,4,Parkdale-High Park
 STR-2406-GHWHPS,44 Glengarry Ave,,M5M,Single/Semi-detached House,8,Eglinton-Lawrence
-STR-2412-HVWSBY,244 Gerrard St E,PH,M5A,Townhouse/ Row House,13,Toronto Centre
 STR-2406-GYYVPV,209 Fort York Blvd,771,M5V,Condominium,10,Spadina-Fort York
 STR-2406-HHFVPW,14 York st,2409,M5J,Apartment,10,Spadina-Fort York
 STR-2406-GBWHPR,140 Symington Ave,,M6P,Single/Semi-detached House,9,Davenport
@@ -2843,6 +2839,7 @@ STR-2408-HWXSBY,512 Bathurst St,3,M5S,Duplex/Triplex/Fourplex,11,University-Rose
 STR-2408-GYVFBV,8 Widmer St,2815,M5V,Condominium,10,Spadina-Fort York
 STR-2408-FTKSBQ,65 Bremner Blvd,3505,M5J,Condominium,10,Spadina-Fort York
 STR-2408-HHRSBW,596 McRoberts Ave,,M6E,Single/Semi-detached House,9,Davenport
+STR-2408-HRQLBY,54 Shirley St,,M6K,Townhouse/ Row House,9,Davenport
 STR-2408-HYWLBZ,121 Manor Rd E,1,M4S,Duplex/Triplex/Fourplex,12,Toronto-St. Paul's
 STR-2408-FMLYBQ,30 Farningham Cres,,M9B,Single/Semi-detached House,2,Etobicoke Centre
 STR-2408-HSFYBY,40 Cadillac Ave,,M3H,Single/Semi-detached House,6,York Centre
@@ -2863,6 +2860,7 @@ STR-2408-GQYYBT,101 Peter St,1711,M5V,Condominium,10,Spadina-Fort York
 STR-2408-GYFYBV,24 Dunsmore Gdns,,M3H,Single/Semi-detached House,6,York Centre
 STR-2408-HWYYBY,88 Carr St,12,M5T,Townhouse/ Row House,10,Spadina-Fort York
 STR-2408-JFFYBZ,5 Sheppard Ave E,3626,M2N,Condominium,18,Willowdale
+STR-2409-GPCPPT,35 Wright Ave,,M6R,Townhouse/ Row House,4,Parkdale-High Park
 STR-2408-GBSYBR,14 York St,6107,M5J,Condominium,10,Spadina-Fort York
 STR-2408-GSXSBV,356 Lippincott St,,M5S,Single/Semi-detached House,11,University-Rosedale
 STR-2408-HYXSBZ,102 Bartley Dr,,M4A,Townhouse/ Row House,16,Don Valley East
@@ -2885,7 +2883,6 @@ STR-2408-HQKSBX,114 Brandon Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2408-HRBFBX,210 Victoria St,816,M5B,Condominium,13,Toronto Centre
 STR-2408-HYHFBY,14 York St,6501,M5J,Condominium,10,Spadina-Fort York
 STR-2408-JGPFBZ,114 Dovercourt Rd,,M6J,Single/Semi-detached House,9,Davenport
-STR-2412-FXHLBR,244 Gladstone Ave,A,M6J,Single/Semi-detached House,9,Davenport
 STR-2408-FMQLBQ,21 Iceboat Ter,2806,M5V,Condominium,10,Spadina-Fort York
 STR-2408-GTQLBV,55 Raeburn Ave,,M3H,Single/Semi-detached House,6,York Centre
 STR-2408-FPWLBQ,98 Lillian St,421,M4S,Condominium,12,Toronto-St. Paul's
@@ -2972,7 +2969,7 @@ STR-2409-GXXSBV,5 Leonard Ave,C,M5T,Duplex/Triplex/Fourplex,11,University-Roseda
 STR-2409-HGVFBW,18 Yonge St,3006,M5E,Condominium,10,Spadina-Fort York
 STR-2409-GRXSBT,115 St Leonard's Ave,,M4N,Single/Semi-detached House,15,Don Valley West
 STR-2409-FLPFBP,14 York St,4404,M5J,Condominium,10,Spadina-Fort York
-STR-2504-GBJVPR,402 Concord Ave,,M6H,Single/Semi-detached House,9,Davenport
+STR-2504-HPZHPX,251 Jarvis St,4412,M5B,Condominium,13,Toronto Centre
 STR-2409-HJBFBW,636 Rhodes Ave,,M4J,Single/Semi-detached House,14,Toronto-Danforth
 STR-2409-HRHFBX,14 York St,2406,M5J,Condominium,10,Spadina-Fort York
 STR-2409-FMWLBQ,251 Jarvis St,508,M5B,Condominium,13,Toronto Centre
@@ -3085,7 +3082,6 @@ STR-2409-GVCPPV,101 Peter St,1511,M5V,Condominium,10,Spadina-Fort York
 STR-2409-FPTBPQ,32 Shangarry Dr,,M1R,Single/Semi-detached House,21,Scarborough Centre
 STR-2409-FWZBPR,27 Tidworth Sq,,M1S,Single/Semi-detached House,23,Scarborough North
 STR-2409-HCZBPW,464 Donlands Ave,,M4J,Single/Semi-detached House,14,Toronto-Danforth
-STR-2511-FRYHPQ,163 Manning Ave,BSMT,M6J,Duplex/Triplex/Fourplex,10,Spadina-Fort York
 STR-2409-HWZBPY,36 Zorra St,2001,M8Z,Condominium,3,Etobicoke-Lakeshore
 STR-2409-FKQPPP,64 Santamonica Blvd,,M1L,Single/Semi-detached House,20,Scarborough Southwest
 STR-2409-GYWPPV,188 Cumberland St,1912,M5R,Condominium,11,University-Rosedale
@@ -3116,6 +3112,7 @@ STR-2410-GVWPPV,12 York St,1502,M5J,Apartment,10,Spadina-Fort York
 STR-2410-HLZBPX,115 Richmond St E,701,M5C,Condominium,13,Toronto Centre
 STR-2410-GGQPPS,1401 Dupont St,618,M6H,Apartment,9,Davenport
 STR-2410-GXCPPV,62 Brunswick Ave,3,M5S,Duplex/Triplex/Fourplex,11,University-Rosedale
+STR-2508-FTWYBQ,396 College St,4,M5T,Apartment,11,University-Rosedale
 STR-2410-GHGBPS,1121 Dufferin St,2,M6H,Single/Semi-detached House,9,Davenport
 STR-2410-JDTBPZ,49 Manderley Dr,,M1N,Single/Semi-detached House,20,Scarborough Southwest
 STR-2410-FZQPPR,18 Valley Stream Dr,,M1V,Townhouse/ Row House,23,Scarborough North
@@ -3208,6 +3205,7 @@ STR-2411-HSTBPY,231 Fort York Blvd,812,M5V,Condominium,10,Spadina-Fort York
 STR-2411-GMJPPT,21 Iceboat Ter,4001,M5V,Condominium,10,Spadina-Fort York
 STR-2411-JCWPPZ,890 Sheppard Ave W,113,M3H,Condominium,6,York Centre
 STR-2411-GGZBPS,151 Dan Leckie Way,358,M5V,Condominium,10,Spadina-Fort York
+STR-2411-HBRYBW,11 Lillian St,303,M4S,Condominium,12,Toronto-St. Paul's
 STR-2411-FSTBPQ,300 Front St W,3413,M5V,Apartment,10,Spadina-Fort York
 STR-2411-GKPLBT,165 Legion Rd N,1828,M8Y,Condominium,3,Etobicoke-Lakeshore
 STR-2411-HJHLBX,168 Simcoe St,805,M5H,Condominium,10,Spadina-Fort York
@@ -3215,7 +3213,6 @@ STR-2411-HRPLBY,30 Shore Breeze Dr,529,M8V,Condominium,3,Etobicoke-Lakeshore
 STR-2411-FMKYBQ,210 Victoria St,2610,M5B,Condominium,13,Toronto Centre
 STR-2411-GLDYBT,91 Joseph Duggan Rd,,M4L,Single/Semi-detached House,19,Beaches-East York
 STR-2411-GTKYBV,435 Margueretta St,,M6H,Single/Semi-detached House,9,Davenport
-STR-2411-HBRYBW,11 Lillian St,303,M4S,Condominium,12,Toronto-St. Paul's
 STR-2411-HJXYBX,477 Richmond St W,602,M5V,Condominium,10,Spadina-Fort York
 STR-2411-FWHLBR,231 Fort York Blvd,1305,M5V,Condominium,10,Spadina-Fort York
 STR-2411-GVRYBV,1968 Bloor St W,9,M6P,Townhouse/ Row House,4,Parkdale-High Park
@@ -3224,9 +3221,10 @@ STR-2411-FQHLBQ,1243 Weston Rd,Main,M6M,Townhouse/ Row House,5,York South-Weston
 STR-2411-FHRYBP,79 Greenbrook Dr,,M6M,Single/Semi-detached House,5,York South-Weston
 STR-2411-GPRYBT,800 Shaw St,1,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2411-GWXYBV,45 Sousa Mendes St,102,M6P,Condominium,9,Davenport
-STR-2411-HPRYBX,4 Lindsey Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2411-HFVLBW,43 Kennedy Ave,,M6S,Single/Semi-detached House,4,Parkdale-High Park
 STR-2411-GHRYBS,173 Edmonton Dr,,M2J,Single/Semi-detached House,17,Don Valley North
+STR-2510-FLKBPP,35 Foxley St,,M6J,Townhouse/ Row House,10,Spadina-Fort York
+STR-2411-HPRYBX,4 Lindsey Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2411-FKPLBP,14 York St,3905,M5J,Condominium,10,Spadina-Fort York
 STR-2411-GBBLBR,46 Borden St,,M5S,Single/Semi-detached House,11,University-Rosedale
 STR-2411-HHBLBW,20 Blue Jays Way,820,M5V,Apartment,10,Spadina-Fort York
@@ -3254,6 +3252,7 @@ STR-2411-HSHLBY,20 North Heights Rd,BSMT,M9B,Single/Semi-detached House,2,Etobic
 STR-2411-HCKYBW,386 Montrose Ave,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2412-GFHLBS,14 York St,6111,M5J,Condominium,10,Spadina-Fort York
 STR-2412-HLHLBX,151 Dan Leckie Way,1603,M5V,Condominium,10,Spadina-Fort York
+STR-2511-FYLHPR,955 Bay St,2212,M5S,Condominium,13,Toronto Centre
 STR-2412-GPVLBT,14 York St,5706,M5J,Condominium,10,Spadina-Fort York
 STR-2412-JDBLBZ,5 Ashby Pl,,M5A,Townhouse/ Row House,13,Toronto Centre
 STR-2412-GHDYBS,251 Jarvis St,2614,M5B,Condominium,13,Toronto Centre
@@ -3274,6 +3273,7 @@ STR-2412-HZQSBZ,151 Dan Leckie Way,2010,M5V,Condominium,10,Spadina-Fort York
 STR-2412-GLZFBT,338 Coxwell Ave,,M4L,Single/Semi-detached House,14,Toronto-Danforth
 STR-2412-HSZFBY,6 Gleneita St,Basement,M1M,Single/Semi-detached House,20,Scarborough Southwest
 STR-2412-HLZFBX,20 John St,717,M5V,Condominium,10,Spadina-Fort York
+STR-2412-HVWSBY,244 Gerrard St E,PH,M5A,Townhouse/ Row House,13,Toronto Centre
 STR-2412-FYZFBR,33 Wood St,1505,M4Y,Apartment,13,Toronto Centre
 STR-2412-JDTFBZ,61 Samba Dr,,M9M,Single/Semi-detached House,7,Humber River-Black Creek
 STR-2412-GHWSBS,65 Bremner Blvd,1701,M5J,Condominium,10,Spadina-Fort York
@@ -3303,8 +3303,6 @@ STR-2412-HBZFBW,153 Wolseley St,,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2412-HKGFBX,251 Jarvis St,1607,M5B,Condominium,13,Toronto Centre
 STR-2412-HZTFBZ,1077 College St,1,M6H,Apartment,9,Davenport
 STR-2412-FPZFBQ,300 Front St W,3503,M5V,Condominium,10,Spadina-Fort York
-STR-2412-FXWSBR,8 Charlotte St,901,M5V,Condominium,10,Spadina-Fort York
-STR-2412-FHZFBP,350 Wellington St W,502,M5V,Condominium,10,Spadina-Fort York
 STR-2412-HVZFBY,251 Jarvis St,210,M5B,Condominium,13,Toronto Centre
 STR-2412-HWQSBY,215 Fort York Blvd,2908,M5V,Condominium,10,Spadina-Fort York
 STR-2412-GHZFBS,2048 Danforth Ave,A,M4C,Apartment,19,Beaches-East York
@@ -3315,6 +3313,7 @@ STR-2412-GZCSBV,151 Sorauren Ave,,M6R,Single/Semi-detached House,4,Parkdale-High
 STR-2412-HQQSBX,44 Northey Dr,Lower,M2L,Single/Semi-detached House,15,Don Valley West
 STR-2412-GCRYBS,295 Adelaide St W,3010,M5V,Condominium,10,Spadina-Fort York
 STR-2412-GDHLBS,56 Sixth St,,M8V,Single/Semi-detached House,3,Etobicoke-Lakeshore
+STR-2412-FXHLBR,244 Gladstone Ave,A,M6J,Single/Semi-detached House,9,Davenport
 STR-2412-GWBLBV,170 Argyle St,C,M6J,Single/Semi-detached House,9,Davenport
 STR-2412-HTVLBY,123 Galt Ave,,M4M,Single/Semi-detached House,14,Toronto-Danforth
 STR-2412-JCBLBZ,251 Jarvis St,1829,M5B,Condominium,13,Toronto Centre
@@ -3494,7 +3493,7 @@ STR-2503-FSGHPQ,12 York St,3002,M5J,Condominium,10,Spadina-Fort York
 STR-2503-FZMHPR,43 Blair Athol Cres,,M9A,Single/Semi-detached House,2,Etobicoke Centre
 STR-2503-HGMHPW,139 Elmer Ave,,M4L,Single/Semi-detached House,19,Beaches-East York
 STR-2503-FKQVPP,18 Divadale Dr,,M4G,Single/Semi-detached House,15,Don Valley West
-STR-2503-GHFBPS,732 Royal York Rd,,M8Y,Single/Semi-detached House,3,Etobicoke-Lakeshore
+STR-2511-GKHVPS,271 Park Home Ave,,M2R,Single/Semi-detached House,18,Willowdale
 STR-2503-GBCVPR,161 Chipwood Cres,303,M2J,Single/Semi-detached House,17,Don Valley North
 STR-2503-GYWVPV,158 Northcliffe Blvd,M,M6E,Duplex/Triplex/Fourplex,9,Davenport
 STR-2503-HHCVPW,20 Blue Jays Way,1106,M5V,Condominium,10,Spadina-Fort York
@@ -3526,6 +3525,7 @@ STR-2503-GXBPPV,795B Manning Ave,1,M6G,Single/Semi-detached House,11,University-
 STR-2503-JDBPPZ,58 Shaver Ave S,,M9B,Single/Semi-detached House,3,Etobicoke-Lakeshore
 STR-2503-FJLBPP,199 Richmond St W,217,M5V,Condominium,10,Spadina-Fort York
 STR-2503-FRSBPQ,68 Burnaby Blvd,1,M5N,Duplex/Triplex/Fourplex,8,Eglinton-Lawrence
+STR-2503-GHFBPS,732 Royal York Rd,,M8Y,Single/Semi-detached House,3,Etobicoke-Lakeshore
 STR-2503-GQLBPT,67 Denison Ave,Lower,M5T,Single/Semi-detached House,10,Spadina-Fort York
 STR-2503-HFYBPW,130 Pemberton Ave,B,M2M,Single/Semi-detached House,18,Willowdale
 STR-2503-HPFBPX,181 Huron St,204,M5T,Condominium,11,University-Rosedale
@@ -3602,6 +3602,7 @@ STR-2504-FYLBPR,156 Glen Park Ave,,M6B,Single/Semi-detached House,8,Eglinton-Law
 STR-2504-GGSBPS,112 George St,1508,M5A,Condominium,13,Toronto Centre
 STR-2504-HFLBPW,177C Caledonia Rd,,M6E,Single/Semi-detached House,9,Davenport
 STR-2504-HMSBPX,401 Manning Ave,3,M6G,Duplex/Triplex/Fourplex,11,University-Rosedale
+STR-2602-HGRFBW,892 Queen St E,A,M4M,Apartment,14,Toronto-Danforth
 STR-2504-GHHPPS,57 Cameron St,1,M5T,Duplex/Triplex/Fourplex,10,Spadina-Fort York
 STR-2504-GQPPPT,15 Iceboat Ter,4001,M5V,Condominium,10,Spadina-Fort York
 STR-2504-GXVPPV,209 Fort York Blvd,1660,M5V,Condominium,10,Spadina-Fort York
@@ -3628,6 +3629,7 @@ STR-2504-GKWVPT,56 Fort York Blvd,G03,M5V,Condominium,10,Spadina-Fort York
 STR-2504-GTCVPV,21 Iceboat Ter,2107,M5V,Condominium,10,Spadina-Fort York
 STR-2504-HBJVPW,65 Bremner Blvd,2509,M5J,Condominium,10,Spadina-Fort York
 STR-2504-FFMHPP,36 Zorra St,2204,M8Z,Condominium,3,Etobicoke-Lakeshore
+STR-2504-HFMHPW,188 Cumberland St,309,M5R,Condominium,11,University-Rosedale
 STR-2504-HZTHPZ,12 York St,2806,M5J,Condominium,10,Spadina-Fort York
 STR-2504-FPJVPQ,163 Bellwoods Ave,Unit B,M6J,Single/Semi-detached House,10,Spadina-Fort York
 STR-2504-GDWVPS,300 Front St W,3302,M5V,Apartment,10,Spadina-Fort York
@@ -3641,14 +3643,13 @@ STR-2504-FRGHPQ,299 Assiniboine Rd,,M3J,Single/Semi-detached House,7,Humber Rive
 STR-2504-FYMHPR,81 Prairie Dr,,M1L,Single/Semi-detached House,20,Scarborough Southwest
 STR-2504-GGTHPS,10 Morrison St,703,M5V,Condominium,10,Spadina-Fort York
 STR-2504-GPZHPT,219 Fort York Blvd,2710,M5V,Condominium,10,Spadina-Fort York
-STR-2504-HFMHPW,188 Cumberland St,309,M5R,Condominium,11,University-Rosedale
 STR-2504-HMTHPX,135 LOWER SHERBOURNE St,862,M5A,Condominium,13,Toronto Centre
 STR-2504-JDGHPZ,300 Front St W,502,M5V,Condominium,10,Spadina-Fort York
 STR-2504-FRWVPQ,460 Jane St,,M6S,Single/Semi-detached House,4,Parkdale-High Park
 STR-2504-HGCVPW,185 Legion Rd N,908,M8Y,Condominium,3,Etobicoke-Lakeshore
 STR-2504-HGTHPW,14 York St,608,M5J,Condominium,10,Spadina-Fort York
-STR-2504-HPZHPX,251 Jarvis St,4412,M5B,Condominium,13,Toronto Centre
 STR-2504-JFMHPZ,65 Bremner Blvd,4208,M5J,Condominium,10,Spadina-Fort York
+STR-2504-GBJVPR,402 Concord Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2504-GZCVPV,9 Greenbriar Rd,201,M2K,Condominium,17,Don Valley North
 STR-2504-FLMHPP,17 Pembroke St,16,M5A,Condominium,13,Toronto Centre
 STR-2504-FTTHPQ,235 York Mills Rd,,M2L,Single/Semi-detached House,15,Don Valley West
@@ -3800,14 +3801,13 @@ STR-2506-GMZHPT,158 Davisville Ave,,M4S,Single/Semi-detached House,12,Toronto-St
 STR-2506-GWGHPV,251 Jarvis St,2310,M5B,Condominium,13,Toronto Centre
 STR-2506-FYCVPR,209 Fort York Blvd,469,M5V,Condominium,10,Spadina-Fort York
 STR-2506-GGJVPS,88 Faye Dr,,M2J,Single/Semi-detached House,17,Don Valley North
-STR-2506-GZJVPV,555 Church St,A2,M4Y,Apartment,13,Toronto Centre
 STR-2506-HFCVPW,251 Jarvis St,3709,M5B,Condominium,13,Toronto Centre
 STR-2506-HVQVPY,832 Bay St,4708,M5S,Condominium,11,University-Rosedale
+STR-2507-GZMLBV,19 Delaney Cres,,M6K,Single/Semi-detached House,9,Davenport
 STR-2506-HFTHPW,836 Manning Ave,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2506-JDMHPZ,251 Jarvis St,4515,M5B,Condominium,13,Toronto Centre
 STR-2506-FJWVPP,251 Jarvis St,620,M5B,Condominium,13,Toronto Centre
 STR-2506-FSCVPQ,21 Pirandello St,1206,M6K,Townhouse/ Row House,10,Spadina-Fort York
-STR-2506-GSCVPT,185 Angus Dr,,M2J,Single/Semi-detached House,17,Don Valley North
 STR-2506-GQWVPT,300 Front St W,914,M5V,Condominium,10,Spadina-Fort York
 STR-2506-HWWVPY,14 York St,3410,M5J,Condominium,10,Spadina-Fort York
 STR-2506-JFCVPZ,31 Futura Dr,,M3N,Single/Semi-detached House,7,Humber River-Black Creek
@@ -3817,6 +3817,8 @@ STR-2506-GYTHPV,300 Front St W,2305,M5V,Condominium,10,Spadina-Fort York
 STR-2506-HGZHPW,11 Cromarty Dr,,M9W,Single/Semi-detached House,1,Etobicoke North
 STR-2506-JFTHPZ,38 Annie Craig Dr,3009,M8V,Condominium,3,Etobicoke-Lakeshore
 STR-2506-GBQVPR,12 York St,5507,M5J,Condominium,10,Spadina-Fort York
+STR-2506-GSCVPT,185 Angus Dr,,M2J,Single/Semi-detached House,17,Don Valley North
+STR-2506-GZJVPV,555 Church St,A2,M4Y,Apartment,13,Toronto Centre
 STR-2506-HHQVPW,36 Sultana Ave,,M6A,Single/Semi-detached House,8,Eglinton-Lawrence
 STR-2506-HYCVPY,11 Northcote Ave,,M6J,Single/Semi-detached House,9,Davenport
 STR-2506-FLTHPP,101 Peter St,3009,M5V,Condominium,10,Spadina-Fort York
@@ -3904,7 +3906,6 @@ STR-2506-FLGLBP,415 Dundas St E,A,M5A,Single/Semi-detached House,13,Toronto Cent
 STR-2506-FTMLBQ,21 Iceboat Ter,831,M5V,Condominium,10,Spadina-Fort York
 STR-2507-GJZLBS,461 Westmount Ave,,M6E,Single/Semi-detached House,12,Toronto-St. Paul's
 STR-2507-GSGLBT,2905 Weston Rd,,M9M,Single/Semi-detached House,7,Humber River-Black Creek
-STR-2507-GZMLBV,19 Delaney Cres,,M6K,Single/Semi-detached House,9,Davenport
 STR-2507-HQZLBX,519 Delaware Ave N,Upper,M6H,Townhouse/ Row House,9,Davenport
 STR-2507-JGMLBZ,91 Runnymede Rd,,M6S,Single/Semi-detached House,4,Parkdale-High Park
 STR-2507-FDSFBP,284 Markham St,1,M6J,Single/Semi-detached House,11,University-Rosedale
@@ -3941,6 +3942,7 @@ STR-2507-FKBSBP,12 York St,306,M5J,Condominium,10,Spadina-Fort York
 STR-2507-FSHSBQ,157 Harbourview Cres,,M8V,Townhouse/ Row House,3,Etobicoke-Lakeshore
 STR-2507-GHVSBS,20 John St,1121,M5V,Condominium,10,Spadina-Fort York
 STR-2507-GRBSBT,415 Leslie St,,M4M,Single/Semi-detached House,14,Toronto-Danforth
+STR-2602-GKVYBT,36 Madawaska Ave,,M2M,Single/Semi-detached House,18,Willowdale
 STR-2507-GYHSBV,98 Lillian St,417,M4S,Condominium,12,Toronto-St. Paul's
 STR-2507-HGPSBW,202 Woodsworth Rd,Upper,M2L,Single/Semi-detached House,15,Don Valley West
 STR-2507-HXBSBY,18 Mansfield Ave,,M6J,Single/Semi-detached House,11,University-Rosedale
@@ -4000,6 +4002,7 @@ STR-2507-HRVSBY,77 Huntley St,2203,M4Y,Apartment,13,Toronto Centre
 STR-2507-HZBSBZ,14 Cassels Ave,,M4E,Single/Semi-detached House,19,Beaches-East York
 STR-2507-FMSFBQ,84 Massey St,,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2507-FVYFBR,38 Grenville St,3704,M4Y,Condominium,13,Toronto Centre
+STR-2603-GGHYBS,1108 Ossington Ave,,M6G,Single/Semi-detached House,9,Davenport
 STR-2507-HBYFBW,132 D'Arcy St,B,M5T,Single/Semi-detached House,11,University-Rosedale
 STR-2507-FGBSBP,21 Iceboat Ter,4209,M5V,Condominium,10,Spadina-Fort York
 STR-2507-GDVSBS,2300 St Clair Ave W,306,M6N,Condominium,5,York South-Weston
@@ -4127,6 +4130,7 @@ STR-2508-GPMLBT,251 Jarvis St,601,M5B,Condominium,13,Toronto Centre
 STR-2508-HMGLBX,71 Plum Treeway,,M2R,Townhouse/ Row House,6,York Centre
 STR-2508-JCTLBZ,680 Queen St W,1,M6J,Apartment,10,Spadina-Fort York
 STR-2508-FJCYBP,83 Empire Ave,,M4M,Single/Semi-detached House,14,Toronto-Danforth
+STR-2604-FZFPPR,36 Preston RD,B2,M6E,Apartment,9,Davenport
 STR-2508-GQCYBT,807 Indian Rd,UN B,M6P,Single/Semi-detached House,4,Parkdale-High Park
 STR-2508-GXJYBV,251 Jarvis St,1706,M5B,Condominium,13,Toronto Centre
 STR-2508-HWCYBY,15 Iceboat Ter,3606,M5V,Condominium,10,Spadina-Fort York
@@ -4135,6 +4139,7 @@ STR-2508-FRZLBQ,30 Oakley Blvd,B,M1P,Single/Semi-detached House,21,Scarborough C
 STR-2508-FZGLBR,30 Nelson St,2805,M5V,Condominium,10,Spadina-Fort York
 STR-2508-GXZLBV,30 Nelson St,3701,M5V,Condominium,10,Spadina-Fort York
 STR-2508-FKJYBP,10 Navy Wharf Crt,4303,M5V,Condominium,10,Spadina-Fort York
+STR-2604-HYCBPY,74 Margueretta St,,M6H,Single/Semi-detached House,9,Davenport
 STR-2508-GJCYBS,350 Concord Ave,A,M6H,Apartment,9,Davenport
 STR-2508-GRJYBT,70 Harvie Ave,,M6E,Single/Semi-detached House,9,Davenport
 STR-2508-GYQYBV,74 Oxford St,Ground,M5T,Townhouse/ Row House,11,University-Rosedale
@@ -4143,7 +4148,6 @@ STR-2508-GJTLBS,28 Linden St,1808,M4Y,Condominium,13,Toronto Centre
 STR-2508-GZGLBV,111 Sandown Ave,Main,M1N,Single/Semi-detached House,20,Scarborough Southwest
 STR-2508-JGGLBZ,17 Avening Dr,,M9V,Single/Semi-detached House,1,Etobicoke North
 STR-2508-FLQYBP,179 Varsity Rd,2,M6S,Apartment,4,Parkdale-High Park
-STR-2508-FTWYBQ,396 College St,4,M5T,Apartment,11,University-Rosedale
 STR-2508-GCCYBR,433 Manning Ave,Main,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2508-HJCYBW,1000 Broadview Ave,304,M4K,Apartment,14,Toronto-Danforth
 STR-2508-HYQYBY,426 Whitmore Ave,,M6E,Single/Semi-detached House,8,Eglinton-Lawrence
@@ -4266,7 +4270,6 @@ STR-2510-GSFHPT,3 Concord Cityplace Way,7603,M5V,Condominium,10,Spadina-Fort Yor
 STR-2510-HHSHPW,1 Concord CityPlace way,4103,M5V,Apartment,10,Spadina-Fort York
 STR-2510-HQYHPX,10 Capreol Crt,301,M5V,Apartment,10,Spadina-Fort York
 STR-2510-HYFHPY,21 Iceboat Ter,PH08,M5V,Condominium,10,Spadina-Fort York
-STR-2510-HZMPPZ,36 Zorra St,608,M8Z,Apartment,3,Etobicoke-Lakeshore
 STR-2510-FLXBPQ,1195 The Queensway,604,M8Z,Apartment,3,Etobicoke-Lakeshore
 STR-2510-FVDBPR,859 The Queensway,1001,M8Z,Apartment,3,Etobicoke-Lakeshore
 STR-2510-GKRBPT,25 Ravine Park Cres,,M1C,Single/Semi-detached House,25,Scarborough-Rouge Park
@@ -4277,6 +4280,7 @@ STR-2510-FVTPPR,30 Nelson St,20,M5V,Condominium,10,Spadina-Fort York
 STR-2510-GCZPPS,144 Shuter St,2,M5A,Townhouse/ Row House,13,Toronto Centre
 STR-2510-GLGPPT,22 Applewood Lane,36,M9C,Townhouse/ Row House,2,Etobicoke Centre
 STR-2510-GTMPPV,36 Zorra St,102,M8Z,Apartment,3,Etobicoke-Lakeshore
+STR-2510-HZMPPZ,36 Zorra St,608,M8Z,Apartment,3,Etobicoke-Lakeshore
 STR-2510-GLXBPT,1269 King St W,1,M6K,Duplex/Triplex/Fourplex,4,Parkdale-High Park
 STR-2510-HCKBPW,832 Bay St,708,M5S,Apartment,11,University-Rosedale
 STR-2510-JBDBPZ,11 Yorkville Ave,3601,M4W,Condominium,11,University-Rosedale
@@ -4372,7 +4376,6 @@ STR-2510-FRDBPQ,300 Front St W,1911,M5V,Condominium,10,Spadina-Fort York
 STR-2510-FYKBPR,137 Roebuck Dr,,M1K,Single/Semi-detached House,20,Scarborough Southwest
 STR-2510-GXDBPV,21 Iceboat Ter,1027,M5V,Condominium,10,Spadina-Fort York
 STR-2510-JDDBPZ,58 Chalkfarm Dr,,M3L,Single/Semi-detached House,7,Humber River-Black Creek
-STR-2601-GDSLBS,238 Seaton St,,M5A,Single/Semi-detached House,13,Toronto Centre
 STR-2510-FYZPPR,13 Neilson Ave,,M1M,Single/Semi-detached House,20,Scarborough Southwest
 STR-2510-GHGPPS,186 Pearson Ave,R,M6R,Single/Semi-detached House,4,Parkdale-High Park
 STR-2510-GQMPPT,2 Anndale Dr,1509,M2N,Condominium,18,Willowdale
@@ -4390,7 +4393,6 @@ STR-2510-FSZPPQ,20 John St,919,M5V,Condominium,10,Spadina-Fort York
 STR-2510-GBGPPR,24 Marlebon Rd,,M9V,Single/Semi-detached House,1,Etobicoke North
 STR-2510-GRTPPT,101 Peter St,2607,M5V,Condominium,10,Spadina-Fort York
 STR-2510-HHGPPW,251 Jarvis St,614,M5B,Condominium,13,Toronto Centre
-STR-2510-FLKBPP,35 Foxley St,,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2510-GKDBPS,53 Jay St,,M6L,Single/Semi-detached House,5,York South-Weston
 STR-2510-GSKBPT,7 Robinson St,B,M6J,Duplex/Triplex/Fourplex,10,Spadina-Fort York
 STR-2510-HYKBPY,251 Jarvis St,2207,M5B,Apartment,13,Toronto Centre
@@ -4422,7 +4424,6 @@ STR-2510-FHHVPP,560 Front St W,727,M5V,Condominium,10,Spadina-Fort York
 STR-2510-FQPVPQ,171 Montrose Ave,,M6J,Single/Semi-detached House,11,University-Rosedale
 STR-2510-HVHVPY,12 York St,4409,M5J,Condominium,10,Spadina-Fort York
 STR-2511-FRFHPQ,58 Aquila Crt,,M9W,Single/Semi-detached House,1,Etobicoke North
-STR-2511-FYLHPR,955 Bay St,2212,M5S,Condominium,13,Toronto Centre
 STR-2511-HFLHPW,800 King St W,212,M5V,Condominium,10,Spadina-Fort York
 STR-2511-FRVVPQ,2300 St Clair Ave W,726,M6N,Condominium,5,York South-Weston
 STR-2511-HPHVPX,188 Cumberland St,2505,M5R,Condominium,11,University-Rosedale
@@ -4508,6 +4509,7 @@ STR-2511-FJBVPP,120 Homewood Ave,701,M4Y,Condominium,13,Toronto Centre
 STR-2511-GGVVPS,251 Jarvis St,2505,M5B,Condominium,13,Toronto Centre
 STR-2511-HMVVPX,77 Howard St,2209,M4X,Apartment,13,Toronto Centre
 STR-2511-JDHVPZ,955 Bay St,2416,M5S,Condominium,13,Toronto Centre
+STR-2511-FRYHPQ,163 Manning Ave,BSMT,M6J,Duplex/Triplex/Fourplex,10,Spadina-Fort York
 STR-2511-GHLHPS,15 Maplewood Ave,905,M6C,Condominium,12,Toronto-St. Paul's
 STR-2511-GXYHPV,465 Shaw St,C,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2511-HGFHPW,21 Iceboat Ter,1202,M5V,Condominium,10,Spadina-Fort York
@@ -4517,7 +4519,6 @@ STR-2511-GYPVPV,249 Manning Ave,,M6J,Single/Semi-detached House,11,University-Ro
 STR-2511-HQBVPX,18 Yonge St,2607,M5E,Condominium,10,Spadina-Fort York
 STR-2511-JFPVPZ,231 Fort York Blvd,115,M5V,Apartment,10,Spadina-Fort York
 STR-2511-FKYHPP,1429 Dufferin St,REAR,M6H,Single/Semi-detached House,9,Davenport
-STR-2511-GCTPPS,473 Silverstone Dr,,M9V,Apartment,1,Etobicoke North
 STR-2511-GBLHPR,36 Zorra St,2007,M8Z,Condominium,3,Etobicoke-Lakeshore
 STR-2511-GJSHPS,36 Zorra St,3304,M8Z,Condominium,3,Etobicoke-Lakeshore
 STR-2511-HHLHPW,50 Bleecker St,B,M4X,Apartment,13,Toronto Centre
@@ -4525,10 +4526,10 @@ STR-2511-HXYHPY,101 Peter St,3710,M5V,Condominium,10,Spadina-Fort York
 STR-2511-JGFHPZ,251 Jarvis St,3808,M5B,Condominium,13,Toronto Centre
 STR-2511-FTVVPQ,251 JARVIS ST,2912,M5B,Condominium,13,Toronto Centre
 STR-2511-GCBVPR,39 St Andrews Blvd,,M9R,Single/Semi-detached House,1,Etobicoke North
-STR-2511-GKHVPS,271 Park Home Ave,,M2R,Single/Semi-detached House,18,Willowdale
 STR-2511-HJBVPW,222 Shaw St,B,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2511-HYPVPY,50 Manitoba St,2,M8Y,Single/Semi-detached House,3,Etobicoke-Lakeshore
 STR-2511-FDZPPP,55 Bremner Blvd,1809,M5J,Condominium,10,Spadina-Fort York
+STR-2511-GCTPPS,473 Silverstone Dr,,M9V,Apartment,1,Etobicoke North
 STR-2511-HZGPPZ,14 York St,5612,M5J,Condominium,10,Spadina-Fort York
 STR-2511-FMXBPQ,28 Argus Crt,,M2J,Condominium,17,Don Valley North
 STR-2511-GDKBPS,90 Markham St,Unit 3B,M6J,Townhouse/ Row House,10,Spadina-Fort York
@@ -4643,6 +4644,7 @@ STR-2512-HBSLBW,65 Bremner Blvd,3501,M5J,Condominium,10,Spadina-Fort York
 STR-2512-HJYLBX,91A Claremont St,,M6J,Single/Semi-detached House,10,Spadina-Fort York
 STR-2512-FFVYBP,199 Richmond St W,2603,M5V,Condominium,10,Spadina-Fort York
 STR-2512-FPSLBQ,19 Valia Rd,,M1E,Single/Semi-detached House,25,Scarborough-Rouge Park
+STR-2606-JCKPVZ,348 Concord Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2512-JBSLBZ,62 Prust Ave,B,M4L,Single/Semi-detached House,14,Toronto-Danforth
 STR-2512-FQHYBQ,30 Nelson St,4001,M5V,Condominium,10,Spadina-Fort York
 STR-2512-FXPYBR,1968 Bloor St W,3,M6P,Townhouse/ Row House,4,Parkdale-High Park
@@ -4651,6 +4653,7 @@ STR-2512-GWHYBV,11 Yorkville Ave,5701,M4W,Condominium,11,University-Rosedale
 STR-2512-HLVYBX,104 Hart Ave,,M1K,Single/Semi-detached House,20,Scarborough Southwest
 STR-2512-HVBYBY,56 Allister Ave,,M1M,Single/Semi-detached House,20,Scarborough Southwest
 STR-2512-JCHYBZ,209 Fort York Blvd,761,M5V,Condominium,10,Spadina-Fort York
+STR-2606-GYJHVV,251 Jarvis St,4308,M5B,Condominium,13,Toronto Centre
 STR-2512-GGLLBS,251 Jarvis St,2305,M5B,Condominium,13,Toronto Centre
 STR-2512-GPSLBT,251 Jarvis St,3105,M5B,Condominium,13,Toronto Centre
 STR-2512-HMLLBX,66 Elinor Ave,,M1R,Duplex/Triplex/Fourplex,21,Scarborough Centre
@@ -4738,6 +4741,7 @@ STR-2601-HRSLBY,40 Tom Longboat Ln,,M5A,Duplex/Triplex/Fourplex,10,Spadina-Fort 
 STR-2601-HYYLBZ,217 Kingston Rd,1,M4L,Duplex/Triplex/Fourplex,19,Beaches-East York
 STR-2601-FFHYBP,100 Western Battery Rd,424,M6K,Condominium,10,Spadina-Fort York
 STR-2601-FMPYBQ,12 York St,2804,M5J,Condominium,10,Spadina-Fort York
+STR-2607-FKVBVP,757 Dovercourt Rd,B,M6H,Apartment,9,Davenport
 STR-2601-FVVYBR,88 Sheppard Ave E,2806,M2N,Condominium,18,Willowdale
 STR-2601-GDBYBS,25 Nicholas Ave,2309,M5A,Apartment,13,Toronto Centre
 STR-2601-GLHYBT,51 Major St,Main Floor,M5S,Townhouse/ Row House,11,University-Rosedale
@@ -4748,6 +4752,7 @@ STR-2601-HSHYBY,299 Campbell Ave,908,M6P,Apartment,9,Davenport
 STR-2601-HZPYBZ,36 Zorra St,504,M8Z,Condominium,3,Etobicoke-Lakeshore
 STR-2601-FFYLBP,300 Front St W,1211,M5V,Condominium,10,Spadina-Fort York
 STR-2601-FWLLBR,801 The Queensway,812,M8Z,Condominium,3,Etobicoke-Lakeshore
+STR-2601-GDSLBS,238 Seaton St,,M5A,Single/Semi-detached House,13,Toronto Centre
 STR-2601-GLYLBT,560 Front St W,1018,M5V,Condominium,10,Spadina-Fort York
 STR-2601-HCLLBW,24 Palacky St,,M1G,Single/Semi-detached House,24,Scarborough-Guildwood
 STR-2601-FGPYBP,155 Brooke Ave,,M5M,Single/Semi-detached House,8,Eglinton-Lawrence
@@ -4865,7 +4870,6 @@ STR-2602-GHXFBS,27 Afton Ave,,M6J,Townhouse/ Row House,9,Davenport
 STR-2602-GRDFBT,151 Dan Leckie Way,621,M5V,Condominium,10,Spadina-Fort York
 STR-2602-HXDFBY,7A Claremont St,,M6J,Townhouse/ Row House,10,Spadina-Fort York
 STR-2602-GYKFBV,219 Fort York Blvd,409,M5V,Condominium,10,Spadina-Fort York
-STR-2602-HGRFBW,892 Queen St E,A,M4M,Apartment,14,Toronto-Danforth
 STR-2602-HPXFBX,168 Simcoe St,318,M5H,Condominium,10,Spadina-Fort York
 STR-2602-FKTSBP,1989 Dufferin St,AP 3,M6E,Apartment,9,Davenport
 STR-2602-FSZSBQ,14 York St,3412,M5J,Condominium,10,Spadina-Fort York
@@ -4882,7 +4886,6 @@ STR-2602-GKDFBS,44 St Annes Rd,,M6J,Single/Semi-detached House,9,Davenport
 STR-2602-GSKFBT,2264 Lake Shore Blvd W,44,M8V,Townhouse/ Row House,3,Etobicoke-Lakeshore
 STR-2602-HHXFBW,18 Yonge St,2603,M5E,Condominium,10,Spadina-Fort York
 STR-2602-HRDFBX,148 Macpherson Ave,,M5R,Single/Semi-detached House,11,University-Rosedale
-STR-2602-GKVYBT,36 Madawaska Ave,,M2M,Single/Semi-detached House,18,Willowdale
 STR-2602-HYKFBY,527 Kingston Rd,,M4L,Apartment,19,Beaches-East York
 STR-2602-JGRFBZ,251 Jarvis st,411,M5B,Condominium,13,Toronto Centre
 STR-2602-FDVYBP,36 Zorra St,411,M8Z,Condominium,3,Etobicoke-Lakeshore
@@ -4954,7 +4957,6 @@ STR-2602-GJPYBS,1 Kyle Lowry Rd,202,M3C,Condominium,16,Don Valley East
 STR-2602-GRVYBT,23 Wyndham St,1,M6K,Townhouse/ Row House,9,Davenport
 STR-2602-GZBYBV,1161 Kingston Rd,306,M1N,Condominium,20,Scarborough Southwest
 STR-2602-HHHYBW,3154 Lake Shore Blvd W,,M8V,Townhouse/ Row House,3,Etobicoke-Lakeshore
-STR-2602-HRXFBY,67 Wayland Ave,,M4E,Single/Semi-detached House,19,Beaches-East York
 STR-2602-HXVYBY,215 Fort York Blvd,3407,M5V,Condominium,10,Spadina-Fort York
 STR-2602-JGBYBZ,138 Parkview Hill Cres,,M4B,Single/Semi-detached House,19,Beaches-East York
 STR-2602-FLLLBP,135 Lower Sherbourne St,1475,M5A,Condominium,13,Toronto Centre
@@ -4972,6 +4974,7 @@ STR-2602-GKXFBT,300 Front St W,3211,M5V,Condominium,10,Spadina-Fort York
 STR-2602-GTDFBV,7 Stonehenge Cres,,M1G,Single/Semi-detached House,24,Scarborough-Guildwood
 STR-2602-HBKFBW,165 Legion Rd N,1223,M8Y,Condominium,3,Etobicoke-Lakeshore
 STR-2602-HJRFBX,115 Niagara St,,M5V,Duplex/Triplex/Fourplex,10,Spadina-Fort York
+STR-2602-HRXFBY,67 Wayland Ave,,M4E,Single/Semi-detached House,19,Beaches-East York
 STR-2602-FFMSBP,21 Iceboat Ter,3103,M5V,Condominium,10,Spadina-Fort York
 STR-2602-GLMSBT,184 Oakridge Dr,,M1M,Single/Semi-detached House,20,Scarborough Southwest
 STR-2602-GTTSBV,255 Fulton Ave,,M4K,Single/Semi-detached House,14,Toronto-Danforth
@@ -5013,6 +5016,7 @@ STR-2602-GXGSBV,43 Bernard Ave,,M5R,Single/Semi-detached House,11,University-Ros
 STR-2602-HFMSBW,300 Front St W,1311,M5V,Condominium,10,Spadina-Fort York
 STR-2602-HMTSBX,209 Fort York Blvd,378,M5V,Apartment,10,Spadina-Fort York
 STR-2602-HVZSBY,800 Lawrence Ave W,1917,M6A,Condominium,8,Eglinton-Lawrence
+STR-2607-GRWHVT,111 Botfield Ave,,M9B,Single/Semi-detached House,2,Etobicoke Centre
 STR-2602-JDGSBZ,1491 O'Connor dr,2,M4B,Townhouse/ Row House,19,Beaches-East York
 STR-2602-FJRFBP,300 Front St W,3911,M5V,Condominium,10,Spadina-Fort York
 STR-2602-FRXFBQ,363 Sorauren Ave,Unit 318,M6R,Condominium,4,Parkdale-High Park
@@ -5022,7 +5026,6 @@ STR-2602-GQRFBT,251 Jarvis St,3901,M5B,Condominium,13,Toronto Centre
 STR-2602-HGDFBW,259A Crawford St,,M6J,Single/Semi-detached House,11,University-Rosedale
 STR-2602-HPKFBX,1187 Roselawn Ave,,M6B,Single/Semi-detached House,8,Eglinton-Lawrence
 STR-2602-HWRFBY,30 Guildcrest Dr,,M1E,Single/Semi-detached House,24,Scarborough-Guildwood
-STR-2602-HXXFBY,100 Oak Park Ave,,M4C,Single/Semi-detached House,19,Beaches-East York
 STR-2602-JDXFBZ,12 York St,1704,M5J,Condominium,10,Spadina-Fort York
 STR-2602-FKGSBP,473 Margueretta St,Lower,M6H,Single/Semi-detached House,9,Davenport
 STR-2602-FSMSBQ,30 Nelson St,3104,M5V,Condominium,10,Spadina-Fort York
@@ -5032,6 +5035,7 @@ STR-2602-GHZSBS,100 Conn Smythe Dr,,M1J,Townhouse/ Row House,24,Scarborough-Guil
 STR-2602-GRGSBT,7 Burnfield Ave,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2602-FKXFBP,25 Lower Simcoe St,209,M5J,Apartment,10,Spadina-Fort York
 STR-2602-HGTSBW,30 Nelson St,1910,M5V,Apartment,10,Spadina-Fort York
+STR-2608-JBLVVZ,157 Gordon Rd,,M2P,Single/Semi-detached House,15,Don Valley West
 STR-2602-HPZSBX,99 Cameron St,912,M5T,Apartment,10,Spadina-Fort York
 STR-2602-HXGSBY,99 Cameron St,1007,M5T,Apartment,10,Spadina-Fort York
 STR-2602-GBKFBR,24 Gordon St,,M6K,Single/Semi-detached House,9,Davenport
@@ -5039,6 +5043,7 @@ STR-2602-GJRFBS,208 Bellwoods Ave,B,M6J,Single/Semi-detached House,11,University
 STR-2602-GRXFBT,270 Wellington St W,1209,M5V,Condominium,10,Spadina-Fort York
 STR-2602-GZDFBV,38 Aberdeen Ave,,M4X,Single/Semi-detached House,13,Toronto Centre
 STR-2602-HHKFBW,200 Victoria St,1110,M5B,Condominium,13,Toronto Centre
+STR-2602-HXXFBY,100 Oak Park Ave,,M4C,Single/Semi-detached House,19,Beaches-East York
 STR-2602-JGDFBZ,251 Jarvis St,530,M5B,Condominium,13,Toronto Centre
 STR-2602-FTTSBQ,120 Homewood Ave,405,M4Y,Apartment,13,Toronto Centre
 STR-2602-GSMSBT,133 York Mills Rd,,M2L,Single/Semi-detached House,15,Don Valley West
@@ -5089,7 +5094,6 @@ STR-2602-HVLLBY,34 Riverdale Ave,Upper,M4K,Duplex/Triplex/Fourplex,14,Toronto-Da
 STR-2602-JCSLBZ,68 Yorkville Ave,705,M5R,Condominium,11,University-Rosedale
 STR-2602-FJBYBP,28 Linden St,1303,M4Y,Condominium,13,Toronto Centre
 STR-2602-FRHYBQ,99 Northcote Ave,,M6J,Single/Semi-detached House,9,Davenport
-STR-2602-GCBYBR,209 Fort York Blvd,358,M5V,Condominium,10,Spadina-Fort York
 STR-2602-FYPYBR,380 Lawson Rd,,M1C,Single/Semi-detached House,25,Scarborough-Rouge Park
 STR-2602-GGVYBS,13 Sylvan Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2602-HFPYBW,458 Roxton Rd,,M6G,Single/Semi-detached House,11,University-Rosedale
@@ -5120,6 +5124,7 @@ STR-2602-HXYLBY,36 Zorra St,3108,M8Z,Condominium,3,Etobicoke-Lakeshore
 STR-2602-JGFLBZ,1185 The Queensway,702,M8Z,Condominium,3,Etobicoke-Lakeshore
 STR-2602-FLPYBP,800 Lawrence Ave W,703,M6A,Condominium,8,Eglinton-Lawrence
 STR-2602-FTVYBQ,758 Crawford St,BSMT,M6G,Single/Semi-detached House,11,University-Rosedale
+STR-2602-GCBYBR,209 Fort York Blvd,358,M5V,Condominium,10,Spadina-Fort York
 STR-2602-GKHYBS,14 York St,1601,M5J,Condominium,10,Spadina-Fort York
 STR-2602-GSPYBT,745 Queen St W,2,M6J,Apartment,10,Spadina-Fort York
 STR-2602-GZVYBV,101 Peter St,3101,M5V,Condominium,10,Spadina-Fort York
@@ -5174,7 +5179,6 @@ STR-2602-FJDFBP,65 Bremner Blvd,2511,M5J,Condominium,10,Spadina-Fort York
 STR-2602-FRKFBQ,210 Victoria St,2404,M5B,Condominium,13,Toronto Centre
 STR-2602-FYRFBR,101 Peter St,2812,M5V,Condominium,10,Spadina-Fort York
 STR-2602-GGXFBS,223 Manning Ave,B,M6J,Single/Semi-detached House,11,University-Rosedale
-STR-2603-GYRFBV,20 Robinglade Dr,,M9B,Single/Semi-detached House,2,Etobicoke Centre
 STR-2602-GXKFBV,57 Finch Ave W,2,M2N,Townhouse/ Row House,18,Willowdale
 STR-2602-HMXFBX,865 Lansdowne Ave,A,M6H,Single/Semi-detached House,9,Davenport
 STR-2602-HFRFBW,140 Simcoe St,1006,M5H,Condominium,10,Spadina-Fort York
@@ -5192,12 +5196,14 @@ STR-2603-FSRFBQ,251 Jarvis St,1905,M5B,Condominium,13,Toronto Centre
 STR-2603-FZXFBR,165 Legion Rd N,631,M8Y,Condominium,3,Etobicoke-Lakeshore
 STR-2603-GJDFBS,45 O'Hara Ave,Basement Unit,M6K,Single/Semi-detached House,4,Parkdale-High Park
 STR-2603-GRKFBT,28 Linden St,1002,M4Y,Condominium,13,Toronto Centre
+STR-2603-GYRFBV,20 Robinglade Dr,,M9B,Single/Semi-detached House,2,Etobicoke Centre
 STR-2603-HGXFBW,18 Yonge St,1408,M5E,Condominium,10,Spadina-Fort York
 STR-2603-HQDFBX,345 Glebemount Ave,,M4C,Single/Semi-detached House,19,Beaches-East York
 STR-2603-HXKFBY,251 Jarvis St,4808,M5B,Condominium,13,Toronto Centre
 STR-2603-JFRFBZ,351 Highfield Rd,,M4L,Single/Semi-detached House,14,Toronto-Danforth
 STR-2603-FKZSBP,41 Athabaska Ave,LOWERLVL,M2M,Single/Semi-detached House,18,Willowdale
 STR-2603-GBMSBR,209 Fort York Blvd,1456,M5V,Condominium,10,Spadina-Fort York
+STR-2611-FWBFHR,1495 Dundas St W,3,M6K,Apartment,9,Davenport
 STR-2603-GJTSBS,251 Jarvis St,815,M5B,Condominium,13,Toronto Centre
 STR-2603-GRZSBT,251 Jarvis St,805,M5B,Condominium,13,Toronto Centre
 STR-2603-GZGSBV,1 Eaton Park Lane,9,M1W,Townhouse/ Row House,22,Scarborough-Agincourt
@@ -5247,7 +5253,6 @@ STR-2603-HTYLBY,2 Eva Rd,623,M9C,Condominium,2,Etobicoke Centre
 STR-2603-JCFLBZ,65 Leitch Ave,201,M3J,Single/Semi-detached House,7,Humber River-Black Creek
 STR-2603-FHPYBP,30 Brunswick Ave,,M5S,Single/Semi-detached House,11,University-Rosedale
 STR-2603-FYBYBR,1 Shaw St,201,M6K,Condominium,10,Spadina-Fort York
-STR-2603-GGHYBS,1108 Ossington Ave,,M6G,Single/Semi-detached House,9,Davenport
 STR-2603-GPPYBT,105 Westhampton Dr,,M9R,Single/Semi-detached House,1,Etobicoke North
 STR-2603-FYSLBR,89 Dunfield Ave,633,M4S,Condominium,12,Toronto-St. Paul's
 STR-2603-GWVYBV,50 Reid Manor,,M8Y,Single/Semi-detached House,3,Etobicoke-Lakeshore
@@ -5276,7 +5281,6 @@ STR-2603-GJFLBS,21 Bournville Dr,,M1E,Single/Semi-detached House,24,Scarborough-
 STR-2603-GRLLBT,251 Jarvis St,1915,M5B,Condominium,13,Toronto Centre
 STR-2603-GYSLBV,10 Capreol Crt,755,M5V,Condominium,10,Spadina-Fort York
 STR-2603-HGYLBW,67 Kenwood Ave,,M6C,Single/Semi-detached House,12,Toronto-St. Paul's
-STR-2603-FSWBPQ,115 Sheridan Ave,,M6K,Single/Semi-detached House,9,Davenport
 STR-2603-HQFLBX,165 Florence Ave,,M2N,Single/Semi-detached House,18,Willowdale
 STR-2603-HXLLBY,15 Trophy Dr,,M4A,Apartment,16,Don Valley East
 STR-2603-JFSLBZ,77 Windrush Trl,,M1C,Single/Semi-detached House,25,Scarborough-Rouge Park
@@ -5322,7 +5326,6 @@ STR-2603-GFTSBS,155 Yorkville Ave,1712,M5R,Condominium,11,University-Rosedale
 STR-2603-GWGSBV,191 Baldwin St,,M5T,Condominium,11,University-Rosedale
 STR-2603-HDMSBW,58 Sidney Belsey Cres,308,M6M,Townhouse/ Row House,5,York South-Weston
 STR-2603-HLTSBX,21 Iceboat Ter,4809,M5V,Condominium,10,Spadina-Fort York
-STR-2603-HWGSBY,55 Bremner Blvd,1407,M5J,Condominium,10,Spadina-Fort York
 STR-2603-HTZSBY,270 Wellington St W,807,M5V,Condominium,10,Spadina-Fort York
 STR-2603-JCGSBZ,8 Eglinton Ave E,Suite3501,M4P,Condominium,12,Toronto-St. Paul's
 STR-2603-FHRFBP,367 Indian Grv,,M6P,Single/Semi-detached House,4,Parkdale-High Park
@@ -5340,6 +5343,7 @@ STR-2603-GQGSBT,3190 Dundas St W,1,M6P,Duplex/Triplex/Fourplex,4,Parkdale-High P
 STR-2603-GXMSBV,21 Iceboat Ter,1907,M5V,Condominium,10,Spadina-Fort York
 STR-2603-HFTSBW,347 Hillmount Ave,,M6B,Single/Semi-detached House,8,Eglinton-Lawrence
 STR-2603-HMZSBX,55 Baby Point Rd,,M6S,Single/Semi-detached House,4,Parkdale-High Park
+STR-2603-HWGSBY,55 Bremner Blvd,1407,M5J,Condominium,10,Spadina-Fort York
 STR-2603-JDMSBZ,104 Park Rd,,M4W,Single/Semi-detached House,11,University-Rosedale
 STR-2603-FJXFBP,369 Shaw St,,M6J,Single/Semi-detached House,11,University-Rosedale
 STR-2603-FZKFBR,923 College St,Unit D,M6H,Duplex/Triplex/Fourplex,9,Davenport
@@ -5430,6 +5434,7 @@ STR-2603-GYFPPV,101 Peter St,4009,M5V,Apartment,10,Spadina-Fort York
 STR-2603-HWYPPY,215 Fort York Blvd,1810,M5V,Condominium,10,Spadina-Fort York
 STR-2603-JFFPPZ,251 Jarvis St,1711,M5B,Condominium,13,Toronto Centre
 STR-2603-FKQBPP,894 Ossington Ave,,M6G,Single/Semi-detached House,9,Davenport
+STR-2603-FSWBPQ,115 Sheridan Ave,,M6K,Single/Semi-detached House,9,Davenport
 STR-2603-GBCBPR,264 Milan St,Lower,M5A,Duplex/Triplex/Fourplex,13,Toronto Centre
 STR-2603-GRQBPT,456 College St,607,M6G,Condominium,11,University-Rosedale
 STR-2603-GYWBPV,35 Viking Lane,2343,M9B,Condominium,3,Etobicoke-Lakeshore
@@ -5885,7 +5890,6 @@ STR-2604-FJCBPP,28 Linden St,1501,M4Y,Condominium,13,Toronto Centre
 STR-2604-FRJBPQ,11 Yorkville Ave,6403,M4W,Condominium,11,University-Rosedale
 STR-2604-FYQBPR,59 Craigmore Cres,BSMT1,M2N,Single/Semi-detached House,18,Willowdale
 STR-2604-GGWBPS,1 Cheyenne Dr,,M1J,Single/Semi-detached House,24,Scarborough-Guildwood
-STR-2604-HGWBPW,103 Sheridan Ave,,M6K,Single/Semi-detached House,9,Davenport
 STR-2604-GQCBPT,109 Sunnyside Ave,A,M6R,Duplex/Triplex/Fourplex,4,Parkdale-High Park
 STR-2604-GXJBPV,30 Nelson St,1207,M5V,Condominium,10,Spadina-Fort York
 STR-2604-HFQBPW,77 Howard St,2312,M4X,Apartment,13,Toronto Centre
@@ -5893,7 +5897,6 @@ STR-2604-HMWBPX,12 York St,4911,M5J,Condominium,10,Spadina-Fort York
 STR-2604-HWCBPY,223 Roncesvalles Ave,1,M6R,Apartment,4,Parkdale-High Park
 STR-2604-JDJBPZ,69 Lynn Williams St,310,M6K,Condominium,10,Spadina-Fort York
 STR-2604-FRYPPQ,55 Bremner Blvd,2608,M5J,Condominium,10,Spadina-Fort York
-STR-2604-FZFPPR,36 Preston RD,B2,M6E,Apartment,9,Davenport
 STR-2604-GHLPPS,14 York St,2704,M5J,Condominium,10,Spadina-Fort York
 STR-2604-GQSPPT,122 Warden Ave,,M1N,Single/Semi-detached House,20,Scarborough Southwest
 STR-2604-HGFPPW,8 Charlotte St,1103,M5V,Condominium,10,Spadina-Fort York
@@ -5905,6 +5908,7 @@ STR-2604-FZWBPR,9 Eastpark Blvd,,M1H,Single/Semi-detached House,24,Scarborough-G
 STR-2604-GJCBPS,501 Yonge St,4607,M4Y,Condominium,13,Toronto Centre
 STR-2604-GRJBPT,14 York St,6208,M5J,Condominium,10,Spadina-Fort York
 STR-2604-GYQBPV,158 Roxton Rd,,M6J,Single/Semi-detached House,11,University-Rosedale
+STR-2604-HGWBPW,103 Sheridan Ave,,M6K,Single/Semi-detached House,9,Davenport
 STR-2604-HQCBPX,46 Meadowbank Rd,,M9B,Single/Semi-detached House,2,Etobicoke Centre
 STR-2604-JFQBPZ,199 Richmond St W,716,M5V,Condominium,10,Spadina-Fort York
 STR-2604-FKYPPP,219 Fort York Blvd,2206,M5V,Condominium,10,Spadina-Fort York
@@ -6072,7 +6076,6 @@ STR-2604-GBQBPR,1778 Dufferin St,3,M6E,Duplex/Triplex/Fourplex,9,Davenport
 STR-2604-GJWBPS,105 George St,801,M5A,Condominium,13,Toronto Centre
 STR-2604-GZJBPV,226 Broadway Ave,,M4P,Single/Semi-detached House,15,Don Valley West
 STR-2604-HQWBPX,30 Greenfield Ave,915,M2N,Condominium,18,Willowdale
-STR-2604-HYCBPY,74 Margueretta St,,M6H,Single/Semi-detached House,9,Davenport
 STR-2604-JGJBPZ,255 Snowdon Ave,,M4N,Single/Semi-detached House,15,Don Valley West
 STR-2604-FTYPPQ,358 Rathburn Rd,,M9B,Single/Semi-detached House,2,Etobicoke Centre
 STR-2604-GKLPPS,72 Walmer Rd,1,M5R,Apartment,11,University-Rosedale
@@ -6285,7 +6288,6 @@ STR-2604-FHDLBP,6 Rollingwood Dr,,M2H,Single/Semi-detached House,17,Don Valley N
 STR-2604-GWKLBV,150 Norton Ave,,M2N,Single/Semi-detached House,18,Willowdale
 STR-2604-FQKLBQ,35 Millicent St,,M6H,Single/Semi-detached House,9,Davenport
 STR-2604-FXRLBR,53 Parkside Dr,1,M6R,Duplex/Triplex/Fourplex,4,Parkdale-High Park
-STR-2608-GYBBVV,1240 Bloor St W,3,M6H,Apartment,9,Davenport
 STR-2604-GFXLBS,300 Front St W,3309,M5V,Condominium,10,Spadina-Fort York
 STR-2604-GPDLBT,858 Dupont St,540,M6G,Condominium,11,University-Rosedale
 STR-2604-HLXLBX,65 Coney Rd,,M8Z,Single/Semi-detached House,3,Etobicoke-Lakeshore
@@ -6335,7 +6337,6 @@ STR-2604-FDSSBP,112 Seaton St,2,M5A,Duplex/Triplex/Fourplex,13,Toronto Centre
 STR-2604-FVFSBR,55 Bremner Blvd,1411,M5J,Condominium,10,Spadina-Fort York
 STR-2604-GCLSBS,70 Armstrong Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2604-GKSSBT,188 Cumberland St,1613,M5R,Condominium,11,University-Rosedale
-STR-2608-HBQHVW,410 Patricia Ave,MAINFL,M2R,Single/Semi-detached House,18,Willowdale
 STR-2604-GSYSBV,155 Yorkville Ave,2410,M5R,Condominium,11,University-Rosedale
 STR-2604-HBFSBW,281 Atlas Ave,,M6C,Single/Semi-detached House,12,Toronto-St. Paul's
 STR-2604-HJLSBX,115 Carnival Crt,,M2R,Single/Semi-detached House,6,York Centre
@@ -6418,7 +6419,6 @@ STR-2605-FLZYBQ,25 Lower Simcoe St,1520,M5J,Condominium,10,Spadina-Fort York
 STR-2605-FVGYBR,56 Galloway Rd,,M1E,Single/Semi-detached House,24,Scarborough-Guildwood
 STR-2605-GCMYBS,16 Skey Lane,2,M6J,Duplex/Triplex/Fourplex,10,Spadina-Fort York
 STR-2605-GKTYBT,140 Carlton St,615,M5A,Apartment,13,Toronto Centre
-STR-2608-HJWHVX,276 Grace St,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2605-HBGYBW,404 Royal York Rd,2R,M8Y,Apartment,3,Etobicoke-Lakeshore
 STR-2605-HJMYBX,251 Jarvis St,4313,M5B,Condominium,13,Toronto Centre
 STR-2605-HRTYBY,24 Abbs St,,M6K,Single/Semi-detached House,4,Parkdale-High Park
@@ -6450,7 +6450,6 @@ STR-2605-FXTYBR,63 Gatwick Ave,,M4C,Single/Semi-detached House,19,Beaches-East Y
 STR-2605-GFZYBS,20 Blue Jays Way,404,M5V,Condominium,10,Spadina-Fort York
 STR-2605-GPGYBT,120 Homewood Ave,2604,M4Y,Condominium,13,Toronto Centre
 STR-2605-HDTYBW,37 Grosvenor St,2908,M4Y,Condominium,13,Toronto Centre
-STR-2610-HFHFHW,759 Queen St W,2,M6J,Apartment,10,Spadina-Fort York
 STR-2605-HLZYBX,251 Jarvis St,3813,M5B,Condominium,13,Toronto Centre
 STR-2605-HVGYBY,101 Peter St,2307,M5V,Condominium,10,Spadina-Fort York
 STR-2605-JCMYBZ,16 Yonge St,1313,M5E,Condominium,10,Spadina-Fort York
@@ -6568,7 +6567,6 @@ STR-2605-HHJFBW,1050 Eastern Ave,443,M4L,Condominium,14,Toronto-Danforth
 STR-2605-HQQFBX,188 Cumberland St,1107,M5R,Condominium,11,University-Rosedale
 STR-2605-HXWFBY,123 Concord Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2605-JGCFBZ,1 Concord CityPlace Way,3308,M5V,Condominium,10,Spadina-Fort York
-STR-2611-FHHFHP,19 Pylon Pl,,M9W,Single/Semi-detached House,1,Etobicoke North
 STR-2605-FTSSBQ,401 Markham St,200,M6G,Duplex/Triplex/Fourplex,11,University-Rosedale
 STR-2605-GBYSBR,9 Knowlton Dr,,M1M,Single/Semi-detached House,20,Scarborough Southwest
 STR-2605-GSLSBT,1 Shaw St,819,M6K,Condominium,10,Spadina-Fort York
@@ -6682,7 +6680,6 @@ STR-2605-GVLSBV,44 Clinton St,2,M6J,Apartment,11,University-Rosedale
 STR-2605-HCSSBW,10 Navy Wharf Crt,3608,M5V,Condominium,10,Spadina-Fort York
 STR-2605-HKYSBX,25 Lower Simcoe St,1127,M5J,Condominium,10,Spadina-Fort York
 STR-2605-HTFSBY,17 Lavery Trl,,M1C,Single/Semi-detached House,25,Scarborough-Rouge Park
-STR-2605-JCSSBZ,21 Donegall Dr,,M4G,Single/Semi-detached House,15,Don Valley West
 STR-2605-JBLSBZ,219 Fort York Blvd,3303,M5V,Condominium,10,Spadina-Fort York
 STR-2605-FGWFBP,105 George St,1813,M5A,Condominium,13,Toronto Centre
 STR-2605-FQCFBQ,215 Fort York Blvd,2410,M5V,Condominium,10,Spadina-Fort York
@@ -6698,6 +6695,7 @@ STR-2605-FXYSBR,955 Bay St,2209,M5S,Condominium,13,Toronto Centre
 STR-2605-HDYSBW,25 Lower Simcoe St,507,M5J,Condominium,10,Spadina-Fort York
 STR-2605-HMFSBX,3 Concord Cityplace Way,3501,M5V,Condominium,10,Spadina-Fort York
 STR-2605-HVLSBY,73 Dagmar Ave,,M4M,Single/Semi-detached House,14,Toronto-Danforth
+STR-2605-JCSSBZ,21 Donegall Dr,,M4G,Single/Semi-detached House,15,Don Valley West
 STR-2605-FJCFBP,32 Spruce St,,M5A,Single/Semi-detached House,13,Toronto Centre
 STR-2605-FRJFBQ,29B Stafford St,,M6J,Single/Semi-detached House,10,Spadina-Fort York
 STR-2605-FYQFBR,101 Peter St,1901,M5V,Condominium,10,Spadina-Fort York
@@ -6746,7 +6744,6 @@ STR-2605-GTGYBV,178 Gladstone Ave,,M6J,Single/Semi-detached House,9,Davenport
 STR-2605-HJTYBX,4 Newbold Ave,303,M4L,Apartment,19,Beaches-East York
 STR-2605-HRZYBY,223 Hidden Trl,,M2R,Single/Semi-detached House,6,York Centre
 STR-2605-FFRLBP,927 Bathurst St,Upper,M5R,Single/Semi-detached House,11,University-Rosedale
-STR-2606-FXSVVR,998 Ossington Ave,A,M6G,Duplex/Triplex/Fourplex,9,Davenport
 STR-2605-FWDLBR,231 Fort York Blvd,729,M5V,Condominium,10,Spadina-Fort York
 STR-2605-GDKLBS,251 Jarvis St,4511,M5B,Condominium,13,Toronto Centre
 STR-2605-GLRLBT,924 Dovercourt Rd,Laneway,M6H,Single/Semi-detached House,9,Davenport
@@ -6793,7 +6790,6 @@ STR-2605-HWTYBY,42 Fairchild Ave,,M2M,Single/Semi-detached House,18,Willowdale
 STR-2605-JDZYBZ,9 Springhurst Ave,B,M6K,Single/Semi-detached House,4,Parkdale-High Park
 STR-2605-FKKLBP,1248 St Clair Ave W,2ND Floor,M6E,Apartment,9,Davenport
 STR-2605-FSRLBQ,27 Kennedy Park Rd,,M6P,Single/Semi-detached House,4,Parkdale-High Park
-STR-2607-HWPBVY,16 Glenelia Ave,,M2M,Single/Semi-detached House,18,Willowdale
 STR-2605-FZXLBR,25 Maida Vale,,M1K,Single/Semi-detached House,21,Scarborough Centre
 STR-2605-GJDLBS,9 Imogene Ave,1,M9M,Single/Semi-detached House,7,Humber River-Black Creek
 STR-2605-GYRLBV,405 Pharmacy Ave,,M1L,Single/Semi-detached House,20,Scarborough Southwest
@@ -7182,7 +7178,6 @@ STR-2606-GPDPVT,71 Lakeview Ave,2,M6J,Duplex/Triplex/Fourplex,9,Davenport
 STR-2606-GWKPVV,46 Logan Ave,,M4M,Townhouse/ Row House,14,Toronto-Danforth
 STR-2606-HDRPVW,36 Olive Ave,PH8,M2N,Condominium,18,Willowdale
 STR-2606-HVDPVY,151 Dan Leckie Way,946,M5V,Condominium,10,Spadina-Fort York
-STR-2606-JCKPVZ,348 Concord Ave,,M6H,Single/Semi-detached House,9,Davenport
 STR-2606-FHVBVP,82 Ellis Park Rd,,M6S,Single/Semi-detached House,4,Parkdale-High Park
 STR-2606-FRBBVQ,55 Triller Ave,406,M6R,Apartment,4,Parkdale-High Park
 STR-2606-FYHBVR,46 Cecil St,3,M5T,Single/Semi-detached House,11,University-Rosedale
@@ -7226,7 +7221,6 @@ STR-2606-HRBBVX,141 Burbank Dr,,M2K,Single/Semi-detached House,17,Don Valley Nor
 STR-2606-HYHBVY,89 Dunfield Ave,1207,M4S,Condominium,12,Toronto-St. Paul's
 STR-2606-FFYVVP,82 King High Ave,Upper suite,M3H,Duplex/Triplex/Fourplex,6,York Centre
 STR-2606-JGPBVZ,386 Yonge St,4307,M5B,Condominium,11,University-Rosedale
-STR-2607-JDVBVZ,209 Langley Ave,BSMT,M4K,Apartment,14,Toronto-Danforth
 STR-2606-FLYVVQ,215 Fort York Blvd,2104,M5V,Apartment,10,Spadina-Fort York
 STR-2606-FVFVVR,251 Jarvis St,207,M5B,Condominium,13,Toronto Centre
 STR-2606-GCLVVS,83 O'Connor Dr,,M4K,Single/Semi-detached House,14,Toronto-Danforth
@@ -7244,7 +7238,6 @@ STR-2606-HBWHVW,181 Sterling Rd,Unit 307,M6R,Condominium,9,Davenport
 STR-2606-HKCHVX,35 Woodward Ave,,M4L,Single/Semi-detached House,5,York South-Weston
 STR-2606-HSJHVY,1 Concord Cityplace Way,7001,M5V,Condominium,10,Spadina-Fort York
 STR-2606-FPFVVQ,25 Cordova Ave,907,M9A,Condominium,3,Etobicoke-Lakeshore
-STR-2608-FQSVVQ,101 Peter St,2205,M5V,Condominium,10,Spadina-Fort York
 STR-2606-FWLVVR,11 Yorkville Ave,2304,M4W,Apartment,11,University-Rosedale
 STR-2606-GDSVVS,80 Coe Hill Dr,212,M6S,Condominium,4,Parkdale-High Park
 STR-2606-GVFVVV,192 Pacific Ave,,M6P,Single/Semi-detached House,4,Parkdale-High Park
@@ -7263,6 +7256,7 @@ STR-2606-HTQHVY,10 Deeside Crt,,M9W,Single/Semi-detached House,1,Etobicoke North
 STR-2606-JBWHVZ,155 Legion Rd N,1402,M8Y,Apartment,3,Etobicoke-Lakeshore
 STR-2606-FHFVVP,119 McGill St,,M5B,Townhouse/ Row House,13,Toronto Centre
 STR-2606-FQLVVQ,101 Peter St,709,M5V,Condominium,10,Spadina-Fort York
+STR-2606-FXSVVR,998 Ossington Ave,A,M6G,Duplex/Triplex/Fourplex,9,Davenport
 STR-2606-GPFVVT,312 Bathurst St,4,M5T,Apartment,10,Spadina-Fort York
 STR-2606-GWLVVV,100 Queen St East,2511,M5C,Condominium,13,Toronto Centre
 STR-2606-HDSVVW,59 Wolseley St,upper,M5T,Single/Semi-detached House,10,Spadina-Fort York
@@ -7288,7 +7282,6 @@ STR-2606-FSJHVQ,155 Yorkville Ave,2304,M5R,Condominium,11,University-Rosedale
 STR-2606-FZQHVR,128 Pendrith St,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2606-GHWHVS,210 Victoria St,3103,M5B,Condominium,13,Toronto Centre
 STR-2606-GRCHVT,154 Edinborough Crt,3,M6N,Duplex/Triplex/Fourplex,5,York South-Weston
-STR-2606-GYJHVV,251 Jarvis St,4308,M5B,Condominium,13,Toronto Centre
 STR-2606-HGQHVW,358 Logan Ave,,M4M,Single/Semi-detached House,14,Toronto-Danforth
 STR-2606-HPWHVX,140 Simcoe St,602,M5H,Condominium,10,Spadina-Fort York
 STR-2606-JFJHVZ,300 Front St W,4212,M5V,Condominium,10,Spadina-Fort York
@@ -7364,6 +7357,8 @@ STR-2607-GQPBVT,36 Zorra St,2403,M8Z,Condominium,3,Etobicoke-Lakeshore
 STR-2607-GXVBVV,1 Ruttan St,112,M6P,Townhouse/ Row House,9,Davenport
 STR-2607-HGBBVW,251 Jarvis St,606,M5B,Condominium,13,Toronto Centre
 STR-2607-HPHBVX,40 Whitehall Rd,Upper Suite,M4W,Single/Semi-detached House,11,University-Rosedale
+STR-2607-HWPBVY,16 Glenelia Ave,,M2M,Single/Semi-detached House,18,Willowdale
+STR-2607-JDVBVZ,209 Langley Ave,BSMT,M4K,Apartment,14,Toronto-Danforth
 STR-2607-FSKPVQ,42 Everett Cres,,M4C,Single/Semi-detached House,19,Beaches-East York
 STR-2607-FZRPVR,67 Munro Blvd,,M2P,Single/Semi-detached House,15,Don Valley West
 STR-2607-GRDPVT,16 Boothroyd Ave,Main,M4J,Single/Semi-detached House,14,Toronto-Danforth
@@ -7372,7 +7367,6 @@ STR-2607-HGRPVW,77 Homewood Ave,A,M4Y,Single/Semi-detached House,13,Toronto Cent
 STR-2607-HPXPVX,300 Front St W,2306,M5V,Condominium,10,Spadina-Fort York
 STR-2607-HXDPVY,20 John St,918,M5V,Apartment,10,Spadina-Fort York
 STR-2607-JFKPVZ,16 Palamar Rd,,M3M,Single/Semi-detached House,6,York Centre
-STR-2607-FKVBVP,757 Dovercourt Rd,B,M6H,Apartment,9,Davenport
 STR-2607-FTBBVQ,560 Front St W,1008,M5V,Condominium,10,Spadina-Fort York
 STR-2607-GBHBVR,120 Homewood Ave,1102,M4Y,Condominium,13,Toronto Centre
 STR-2607-GJPBVS,832 Bay St,709,M5S,Condominium,11,University-Rosedale
@@ -7458,7 +7452,6 @@ STR-2607-FKWHVP,71 Araman Dr,,M1T,Single/Semi-detached House,22,Scarborough-Agin
 STR-2607-FTCHVQ,80 Western Battery Rd,401,M6K,Condominium,10,Spadina-Fort York
 STR-2607-GBJHVR,180 Benjamin Boake Trl,,M3J,Single/Semi-detached House,6,York Centre
 STR-2607-GJQHVS,12 Hawkshead Cres,,M1W,Townhouse/ Row House,22,Scarborough-Agincourt
-STR-2607-GRWHVT,111 Botfield Ave,,M9B,Single/Semi-detached House,2,Etobicoke Centre
 STR-2607-GZCHVV,155 Yorkville Ave,2607,M5R,Condominium,11,University-Rosedale
 STR-2607-HQQHVX,449 Montrose Ave,BSMT,M6G,Townhouse/ Row House,11,University-Rosedale
 STR-2607-JGCHVZ,8 Springhurst Ave,Unit 1,M6K,Single/Semi-detached House,4,Parkdale-High Park
@@ -7575,7 +7568,6 @@ STR-2608-GVLVVV,21 Iceboat Ter,823,M5V,Condominium,10,Spadina-Fort York
 STR-2608-HCSVVW,502 King St E,,M5A,Townhouse/ Row House,13,Toronto Centre
 STR-2608-HKYVVX,1389 Birchmount Rd,,M1P,Single/Semi-detached House,21,Scarborough Centre
 STR-2608-HTFVVY,890 Queen St E,B,M4M,Apartment,14,Toronto-Danforth
-STR-2608-JBLVVZ,157 Gordon Rd,,M2P,Single/Semi-detached House,15,Don Valley West
 STR-2608-FGWHVP,411 Coxwell Ave,,M4L,Single/Semi-detached House,19,Beaches-East York
 STR-2608-FQCHVQ,12 York St,2009,M5J,Condominium,10,Spadina-Fort York
 STR-2608-FXJHVR,270 Wellington St W,814,M5V,Condominium,10,Spadina-Fort York
@@ -7585,6 +7577,7 @@ STR-2608-HDJHVW,101 Peter St,1405,M5V,Condominium,10,Spadina-Fort York
 STR-2608-HTWHVY,101 Peter St,716,M5V,Condominium,10,Spadina-Fort York
 STR-2608-JCCHVZ,832 Bay St,4406,M5S,Condominium,11,University-Rosedale
 STR-2608-FHLVVP,231 Fort York Blvd,1301,M5V,Condominium,10,Spadina-Fort York
+STR-2608-FQSVVQ,101 Peter St,2205,M5V,Condominium,10,Spadina-Fort York
 STR-2608-FXYVVR,102 Hallsport Cres,BSMT,M3M,Single/Semi-detached House,6,York Centre
 STR-2608-GGFVVS,832 Bay St,1002,M5S,Condominium,11,University-Rosedale
 STR-2608-GPLVVT,251 Jarvis St,3708,M5B,Condominium,13,Toronto Centre
@@ -7691,6 +7684,7 @@ STR-2608-FSBBVQ,30 Tretti Way,1003,M3H,Condominium,6,York Centre
 STR-2608-FZHBVR,28 Harrison Garden Blvd,1102,M2N,Condominium,18,Willowdale
 STR-2608-GHPBVS,99 Cameron St,701,M5T,Apartment,10,Spadina-Fort York
 STR-2608-GQVBVT,62 Triller Ave,304,M6R,Apartment,4,Parkdale-High Park
+STR-2608-GYBBVV,1240 Bloor St W,3,M6H,Apartment,9,Davenport
 STR-2608-HGHBVW,15 Plainfield Rd,,M9N,Single/Semi-detached House,5,York South-Weston
 STR-2608-HPPBVX,21 Carlton St,609,M5B,Apartment,13,Toronto Centre
 STR-2608-HWVBVY,453 Dundas St W,2,M5T,Apartment,10,Spadina-Fort York
@@ -7721,6 +7715,8 @@ STR-2608-FMJHVQ,15 Dundonald St,2106,M4Y,Apartment,13,Toronto Centre
 STR-2608-GCWHVS,12 York St,2611,M5J,Condominium,10,Spadina-Fort York
 STR-2608-GLCHVT,300 Front St W,2907,M5V,Condominium,10,Spadina-Fort York
 STR-2608-GTJHVV,388 Yonge St,7210,M5B,Condominium,11,University-Rosedale
+STR-2608-HBQHVW,410 Patricia Ave,MAINFL,M2R,Single/Semi-detached House,18,Willowdale
+STR-2608-HJWHVX,276 Grace St,,M6G,Single/Semi-detached House,11,University-Rosedale
 STR-2608-HSCHVY,251 Jarvis St,4208,M5B,Apartment,13,Toronto Centre
 STR-2608-HZJHVZ,30 Nelson St,1004,M5V,Condominium,10,Spadina-Fort York
 STR-2608-FFSVVP,231 Fort York Blvd,901,M5V,Condominium,10,Spadina-Fort York
@@ -7942,11 +7938,11 @@ STR-2609-FJYYHP,1044 Bathurst St,3rd FL,M5R,Apartment,11,University-Rosedale
 STR-2609-FSFYHQ,103 Madawaska Ave,,M2M,Single/Semi-detached House,18,Willowdale
 STR-2609-FZLYHR,49 East Liberty St,1106,M6K,Condominium,10,Spadina-Fort York
 STR-2609-GHSYHS,101 Peter St,2402,M5V,Apartment,10,Spadina-Fort York
-STR-2611-HTDSHY,144 Almore Ave,,M3H,Single/Semi-detached House,6,York Centre
 STR-2609-GQYYHT,12 York St,4402,M5J,Condominium,10,Spadina-Fort York
 STR-2609-GYFYHV,25 Eastlea Cres,,M1T,Single/Semi-detached House,22,Scarborough-Agincourt
 STR-2609-HGLYHW,8 Charnleigh Crt,,M9V,Single/Semi-detached House,1,Etobicoke North
 STR-2609-HPSYHX,3 Concord Cityplace Wy,1107,M5V,Condominium,10,Spadina-Fort York
+STR-2610-FJKSHP,13 Benlamond Ave,,M4E,Single/Semi-detached House,19,Beaches-East York
 STR-2609-FKQLHP,7 Chopin Ave,,M1K,Single/Semi-detached House,21,Scarborough Centre
 STR-2609-FSWLHQ,52 Patricia Ave,BSMT,M2M,Single/Semi-detached House,18,Willowdale
 STR-2609-GBCLHR,26 Seabrook Ave,,M6L,Single/Semi-detached House,5,York South-Weston
@@ -8015,10 +8011,10 @@ STR-2610-FYHFHR,4365 Bloor Street W,315,M9C,Condominium,2,Etobicoke Centre
 STR-2610-GGPFHS,105 George St,1412,M5A,Apartment,13,Toronto Centre
 STR-2610-GPVFHT,51 Harcourt Ave,,M4J,Single/Semi-detached House,14,Toronto-Danforth
 STR-2610-GXBFHV,14 Hickory St,2,M5T,Duplex/Triplex/Fourplex,11,University-Rosedale
+STR-2610-HFHFHW,759 Queen St W,2,M6J,Apartment,10,Spadina-Fort York
 STR-2610-HMPFHX,20 John St,1020,M5V,Apartment,10,Spadina-Fort York
 STR-2610-HVVFHY,25 Lower Simcoe St,623,M5J,Condominium,10,Spadina-Fort York
 STR-2610-JDBFHZ,37 Grosvenor St,2209,M4Y,Condominium,13,Toronto Centre
-STR-2610-FJKSHP,13 Benlamond Ave,,M4E,Single/Semi-detached House,19,Beaches-East York
 STR-2610-FRRSHQ,90 Barrington Ave,,M4C,Single/Semi-detached House,19,Beaches-East York
 STR-2610-GHDSHS,113A McIntosh St,Main,M1N,Duplex/Triplex/Fourplex,20,Scarborough Southwest
 STR-2610-GXRSHV,228 Ryding Ave,C,M6N,Duplex/Triplex/Fourplex,5,York South-Weston
@@ -8177,6 +8173,7 @@ STR-2611-HLKSHX,101 Peter St,2802,M5V,Condominium,10,Spadina-Fort York
 STR-2611-HTRSHY,21 Iceboat Ter,4208,M5V,Condominium,10,Spadina-Fort York
 STR-2611-JBXSHZ,1635 Military Trl,236,M1C,Apartment,25,Scarborough-Rouge Park
 STR-2611-FQPFHQ,25 Dervock Cres,5,M2K,Townhouse/ Row House,17,Don Valley North
+STR-2611-FHHFHP,19 Pylon Pl,,M9W,Single/Semi-detached House,1,Etobicoke North
 STR-2611-GGBFHS,25 Lower Simcoe St,909,M5J,Condominium,10,Spadina-Fort York
 STR-2611-GWPFHV,814 Dovercourt Rd,A,M6H,Single/Semi-detached House,9,Davenport
 STR-2611-HDVFHW,30 Shore Breeze Dr,521,M8V,Apartment,3,Etobicoke-Lakeshore
@@ -8320,7 +8317,6 @@ STR-2611-HBKSHW,231 Fort York Blvd,507,M5V,Condominium,10,Spadina-Fort York
 STR-2611-HJRSHX,394 Coxwell Ave,Unit 2,M4L,Single/Semi-detached House,14,Toronto-Danforth
 STR-2611-HRXSHY,209 Fort York Blvd,1672,M5V,Condominium,10,Spadina-Fort York
 STR-2611-FMVFHQ,251 Jarvis St,3209,M5B,Condominium,13,Toronto Centre
-STR-2611-FWBFHR,1495 Dundas St W,3,M6K,Apartment,9,Davenport
 STR-2611-GDHFHS,251 Crawford St,,M6J,Single/Semi-detached House,11,University-Rosedale
 STR-2611-GLPFHT,215 Fort York Blvd,1701,M5V,Condominium,10,Spadina-Fort York
 STR-2611-GTVFHV,33 DALTON RD,1,M5R,Duplex/Triplex/Fourplex,11,University-Rosedale
@@ -8334,6 +8330,7 @@ STR-2611-GDXSHS,101 Peter St,3505,M5V,Condominium,10,Spadina-Fort York
 STR-2611-GVKSHV,21 Iceboat Ter,3509,M5V,Condominium,10,Spadina-Fort York
 STR-2611-HCRSHW,21 Iceboat Ter,3612,M5V,Apartment,10,Spadina-Fort York
 STR-2611-HKXSHX,792 Davenport Rd,,M6G,Single/Semi-detached House,12,Toronto-St. Paul's
+STR-2611-HTDSHY,144 Almore Ave,,M3H,Single/Semi-detached House,6,York Centre
 STR-2611-JBKSHZ,233 Carlaw Ave,603,M4M,Condominium,14,Toronto-Danforth
 STR-2611-FGVFHP,34 Camarel Cres,,M1K,Single/Semi-detached House,21,Scarborough Centre
 STR-2611-FQBFHQ,175 Harewood Ave,,M1M,Single/Semi-detached House,20,Scarborough Southwest
